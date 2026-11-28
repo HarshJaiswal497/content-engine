@@ -168,3 +168,10 @@
 {"id": "queue/2026-11-28/instagram-reel#facebook", "status": "published", "at": "2026-11-28T07:00:43+00:00", "remote_id": "1155357720304763", "url": "https://www.facebook.com/1155357720304763", "attempts": 1}
 {"id": "queue/2026-11-28/instagram", "status": "published", "at": "2026-11-28T14:00:58+00:00", "remote_id": "18104324693393674", "url": "https://www.instagram.com/p/DgSa5vtoeOF/", "note": null, "attempts": 1}
 {"id": "queue/2026-11-28/instagram#facebook", "status": "published", "at": "2026-11-28T14:01:06+00:00", "remote_id": "1458233884029192_122117347545518200", "url": "https://www.facebook.com/1458233884029192_122117347545518200", "attempts": 1}
+{"id": "queue/2026-11-30/youtube", "status": "handoff", "at": "2026-11-28T22:06:03+00:00", "remote_id": "52", "note": "weekly upload issue opened", "attempts": 1}
+{"id": "queue/2026-12-01/youtube", "status": "handoff", "at": "2026-11-28T22:06:03+00:00", "remote_id": "52", "note": "weekly upload issue opened", "attempts": 1}
+{"id": "queue/2026-12-02/youtube", "status": "handoff", "at": "2026-11-28T22:06:03+00:00", "remote_id": "52", "note": "weekly upload issue opened", "attempts": 1}
+{"id": "queue/2026-12-03/youtube", "status": "handoff", "at": "2026-11-28T22:06:03+00:00", "remote_id": "52", "note": "weekly upload issue opened", "attempts": 1}
+{"id": "queue/2026-12-04/youtube", "status": "handoff", "at": "2026-11-28T22:06:03+00:00", "remote_id": "52", "note": "weekly upload issue opened", "attempts": 1}
+{"id": "queue/2026-12-05/youtube", "status": "handoff", "at": "2026-11-28T22:06:03+00:00", "remote_id": "52", "note": "weekly upload issue opened", "attempts": 1}
+{"id": "queue/2026-12-06/youtube", "status": "handoff", "at": "2026-11-28T22:06:03+00:00", "remote_id": "52", "note": "weekly upload issue opened", "attempts": 1}
