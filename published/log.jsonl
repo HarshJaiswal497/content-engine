@@ -176,3 +176,5 @@
 {"id": "queue/2026-12-05/youtube", "status": "handoff", "at": "2026-11-28T22:06:03+00:00", "remote_id": "52", "note": "weekly upload issue opened", "attempts": 1}
 {"id": "queue/2026-12-06/youtube", "status": "handoff", "at": "2026-11-28T22:06:03+00:00", "remote_id": "52", "note": "weekly upload issue opened", "attempts": 1}
 {"id": "queue/2026-11-29/linkedin", "status": "published", "at": "2026-11-29T03:45:05+00:00", "remote_id": "urn:li:ugcPost:7532650819838697473", "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532650819838697473/", "note": null, "attempts": 1}
+{"id": "queue/2026-11-29/instagram-reel", "status": "published", "at": "2026-11-29T07:01:35+00:00", "remote_id": "18122940997996586", "url": "https://www.instagram.com/reel/DgUPrIxMVq4/", "note": null, "attempts": 1}
+{"id": "queue/2026-11-29/instagram-reel#facebook", "status": "published", "at": "2026-11-29T07:01:41+00:00", "remote_id": "1659267542410654", "url": "https://www.facebook.com/1659267542410654", "attempts": 1}
