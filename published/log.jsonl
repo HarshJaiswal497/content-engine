@@ -175,3 +175,4 @@
 {"id": "queue/2026-12-04/youtube", "status": "handoff", "at": "2026-11-28T22:06:03+00:00", "remote_id": "52", "note": "weekly upload issue opened", "attempts": 1}
 {"id": "queue/2026-12-05/youtube", "status": "handoff", "at": "2026-11-28T22:06:03+00:00", "remote_id": "52", "note": "weekly upload issue opened", "attempts": 1}
 {"id": "queue/2026-12-06/youtube", "status": "handoff", "at": "2026-11-28T22:06:03+00:00", "remote_id": "52", "note": "weekly upload issue opened", "attempts": 1}
+{"id": "queue/2026-11-29/linkedin", "status": "published", "at": "2026-11-29T03:45:05+00:00", "remote_id": "urn:li:ugcPost:7532650819838697473", "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532650819838697473/", "note": null, "attempts": 1}
