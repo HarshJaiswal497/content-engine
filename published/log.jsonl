@@ -183,3 +183,4 @@
 {"id": "queue/2026-11-30/linkedin", "status": "published", "at": "2026-11-30T03:45:02+00:00", "remote_id": "urn:li:share:7533013191581216769", "url": "https://www.linkedin.com/feed/update/urn:li:share:7533013191581216769/", "note": null, "attempts": 1}
 {"id": "queue/2026-11-30/instagram-reel", "status": "published", "at": "2026-11-30T09:46:09+00:00", "remote_id": "18122835511990159", "url": "https://www.instagram.com/reel/DgXHTC-hQpG/", "note": null, "attempts": 1}
 {"id": "queue/2026-11-30/instagram-reel#facebook", "status": "published", "at": "2026-11-30T09:46:16+00:00", "remote_id": "2679615282479155", "url": "https://www.facebook.com/2679615282479155", "attempts": 1}
+{"id": "queue/2026-12-01/linkedin", "status": "published", "at": "2026-12-01T03:45:06+00:00", "remote_id": "urn:li:ugcPost:7533375599189495808", "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533375599189495808/", "note": null, "attempts": 1}
