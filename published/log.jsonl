@@ -191,3 +191,6 @@
 {"id": "queue/2026-12-02/linkedin", "status": "published", "at": "2026-12-02T09:31:40+00:00", "remote_id": "urn:li:share:7533825203483906049", "url": "https://www.linkedin.com/feed/update/urn:li:share:7533825203483906049/", "note": null, "attempts": 1}
 {"id": "queue/2026-12-02/instagram-reel", "status": "published", "at": "2026-12-02T09:32:13+00:00", "remote_id": "18506578297106703", "url": "https://www.instagram.com/reel/DgcPTNLxa8b/", "note": null, "attempts": 1}
 {"id": "queue/2026-12-02/instagram-reel#facebook", "status": "published", "at": "2026-12-02T09:32:20+00:00", "remote_id": "4514132288827999", "url": "https://www.facebook.com/4514132288827999", "attempts": 1}
+{"id": "queue/2026-12-03/linkedin", "status": "published", "at": "2026-12-03T12:00:20+00:00", "remote_id": "urn:li:ugcPost:7534225002972332032", "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534225002972332032/", "note": null, "attempts": 1}
+{"id": "queue/2026-12-03/instagram-reel", "status": "published", "at": "2026-12-03T12:00:53+00:00", "remote_id": "17929640856204803", "url": "https://www.instagram.com/reel/DgfFG5CtXZ7/", "note": null, "attempts": 1}
+{"id": "queue/2026-12-03/instagram-reel#facebook", "status": "published", "at": "2026-12-03T12:01:01+00:00", "remote_id": "29644157048554848", "url": "https://www.facebook.com/29644157048554848", "attempts": 1}
