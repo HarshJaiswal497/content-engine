@@ -1,0 +1,30 @@
+platform: linkedin
+format: text
+scheduled_at: '2026-12-07T09:15:00+05:30'
+app: setalytix
+pillar: engineering-deep-dive
+text: 'With one split, my gym app worked. With two, it showed the wrong workout.
+
+
+  Setalytix shows today''s workout from your split. But nothing actually said which split was yours. Today used the first one in a list sorted newest-first. With one split, nobody could tell. Add a second, and the new one quietly took over Today.
+
+
+  The fix was to make the choice explicit. Each split is now active or not, and the database refuses two active ones. A new split starts inactive unless it''s your first. Delete the active one, and the oldest remaining split takes over.
+
+
+  One gotcha: the database change had to go in before the app update. The new code asks for the active flag, so shipping the code first would have broken Today and Splits.
+
+
+  Reported at 13:53. Fixed, deployed and confirmed by about 14:12.
+
+
+  "Whichever comes first" is a decision nobody made. Make it on purpose, then test with two of everything.
+
+
+  I''m open to software developer, backend and AI-native engineering roles. If your team ships like this, I''d love to talk.
+
+
+  https://app.setalytix.in
+
+
+  #buildinpublic #webdev #softwareengineering'

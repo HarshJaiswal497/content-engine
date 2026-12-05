@@ -1,0 +1,35 @@
+platform: instagram
+format: carousel
+scheduled_at: '2026-12-11T19:30:00+05:30'
+app: slipnote
+pillar: feature-spotlight
+text: 'Open a note and watch it being drawn again, in the rhythm it was drawn, in 6 seconds at most. React by peeling a sticker off the sheet. Then doodle back.
+
+
+  Slipnote is in development. Join the waitlist, link in bio.
+
+
+  #slipnote #handwrittennotes #doodle #stickers #widgets #android #buildinpublic'
+slides:
+- type: cover
+  kicker: Seeing a note
+  title: Watch it *drawn again*
+- type: point
+  number: 1
+  title: '*Replay* the drawing'
+  body: It keeps the rhythm it was drawn with, in 6 seconds at most.
+- type: point
+  number: 2
+  title: '*Peel* a sticker'
+  body: Reactions are a peel-off sticker sheet, not a row of icons.
+- type: point
+  number: 3
+  title: Doodle *back*
+  body: Answer the note with a drawing of your own.
+- type: point
+  number: 4
+  title: Keep the *history*
+  body: Every note in the circle, there when you want to look back.
+- type: cta
+  title: Join the *waitlist*
+  body: Link in bio

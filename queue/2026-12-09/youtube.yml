@@ -1,0 +1,20 @@
+platform: youtube
+format: short
+scheduled_at: '2026-12-09T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: 'Vibe coding: test your app from a cold start'
+  description: 'Why Your AI App Breaks, part 3 of 7: my app worked from recent apps and broke from a cold start. How to test every way in. The cold-start test is free, link in my bio.
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - vibe coding
+  - build with ai
+  - app testing
+  - cold start
+  - first app
+  - beginner

@@ -20,6 +20,13 @@ Since 29 Nov the Reels say "free guide, link in my bio" (no comment word). The c
 | EDGE | First App with AI 5: Ten Edge-Case Questions | https://drive.google.com/file/d/1HPeS1hSaWYhkIfDiWvEeNw5aj1uHjNZc/view?usp=drivesdk | Fri 4 Dec 2026 |
 | LAUNCH | First App with AI 6: First-Week Launch Checklist | https://drive.google.com/file/d/1l00xCGBk3eMqgOER6G4tIJhEVaBMxqJI/view?usp=drivesdk | Sat 5 Dec 2026 |
 | ROADMAP | First App with AI 7: The Six-Step Roadmap | https://drive.google.com/file/d/1iRNoHbNtYshqQiQ8FhoE8QHsk6H2XSZS/view?usp=drivesdk | Sun 6 Dec 2026 |
+| (bio) | Why Your AI App Breaks 1: The Zero-One-Two Test | PENDING: not uploaded yet | Mon 7 Dec 2026 |
+| (bio) | Why Your AI App Breaks 2: The Rule-Out List | PENDING: not uploaded yet | Tue 8 Dec 2026 |
+| (bio) | Why Your AI App Breaks 3: The Cold-Start Test | PENDING: not uploaded yet | Wed 9 Dec 2026 |
+| (bio) | Why Your AI App Breaks 4: The Three-State Prompt | PENDING: not uploaded yet | Thu 10 Dec 2026 |
+| (bio) | Why Your AI App Breaks 5: Where to Find the Log | PENDING: not uploaded yet | Fri 11 Dec 2026 |
+| (bio) | Why Your AI App Breaks 6: The Fix-Plus-Test Prompt | PENDING: not uploaded yet | Sat 12 Dec 2026 |
+| (bio) | Why Your AI App Breaks 7: The Six-Test Checklist | PENDING: not uploaded yet | Sun 13 Dec 2026 |
 
 ## Reply to send
 

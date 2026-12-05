@@ -1,0 +1,78 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-11T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Stop describing bugs to your AI, paste the log, one line of mine found the cause.
+
+
+  Notes in my app were saving, but no notification came. Nothing looked wrong on the phone. So I opened the server''s live log, and right after OK it said "Illegal invocation". That was the whole clue. The fix ended up 2 lines long, and I added tests so it can''t sneak back.
+
+
+  Copy the whole log into the chat. Don''t summarise it.
+
+
+  Why Your AI App Breaks, part 5 of 7. Where to find the log is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Stop describing bugs to your AI, paste the log, one line of mine found the cause.
+  head: Paste the *log*
+  react: thinking
+  react_at: log
+  card:
+    type: code
+    file: chat.txt
+    code: 'you: [[bad:notifications don''t work]]
+
+      AI: [[bad:try restarting?]]'
+    stamp: GUESSING
+  tag: WHY IT BREAKS 5 OF 7
+- say: In my notes app, notes were saving, but no notification arrived. The app looked fine, so I opened the server's live log.
+  head: Saved, but *no push*
+  tag: REAL BUG
+  card:
+    type: code
+    file: what-i-saw.txt
+    code: 'note saved [[good:✓]]
+
+      notification [[bad:✗]]'
+- say: Right after OK, it said Illegal invocation. That one line pointed straight at the cause, and the fix was two lines, with tests.
+  head: One line, *the cause*
+  tag: THE LOG
+  react: cheer
+  react_at: cause
+  card:
+    type: code
+    file: server log
+    code: 'notify → [[good:OK]]
+
+      [[bad:TypeError: Illegal invocation]]'
+    pill: 2-LINE FIX
+- say: 'Where to look: the browser console for web apps, the phone''s log for Android, and the server''s log for everything in between.'
+  head: Know *where* to look
+  tag: 3 LOGS
+  card:
+    type: flow
+    file: where the log is
+    nodes:
+    - title: Browser
+      sub: console
+    - title: Phone
+      sub: device log
+    - title: Server
+      sub: live log
+    note: Paste it in full, not a summary.
+- say: Where to find the log is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 6 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story

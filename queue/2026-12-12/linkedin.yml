@@ -1,0 +1,42 @@
+platform: linkedin
+format: carousel
+scheduled_at: '2026-12-12T09:15:00+05:30'
+app: slipnote
+pillar: product-calls
+text: 'Three small calls from one week of Slipnote. None took long. All of them changed how it feels.
+
+
+  1. A heart went missing. A name followed by ♡ showed without the heart on widgets, because the fonts the widget uses have no heart. So it became "<name> says hi".
+
+
+  2. Slip got an angry face for deleting a page. I said no: keep Slip''s own looks, just open his mouth.
+
+
+  3. A label colour painted dark fades over a friend''s note. It broke the one rule that nothing covers a friend''s note, so the option went. An option should do exactly what its name says.
+
+
+  Slipnote is in development. Waitlist:
+
+  https://harshjaiswal497.github.io/content-engine/slipnote/
+
+
+  #buildinpublic #productdesign #android'
+slides:
+- type: cover
+  kicker: Product calls
+  title: '*3 small* calls'
+- type: point
+  number: 1
+  title: The *missing* heart
+  body: The widget's fonts have no heart, so the line became "says hi".
+- type: point
+  number: 2
+  title: Keep Slip's *own* face
+  body: No angry face. Just open his mouth.
+- type: point
+  number: 3
+  title: Nothing covers *their* note
+  body: A label colour that faded over a friend's note was removed.
+- type: cta
+  title: Follow the *build*
+  body: Slipnote is in development.

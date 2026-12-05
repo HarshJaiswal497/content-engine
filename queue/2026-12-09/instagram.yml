@@ -1,0 +1,35 @@
+platform: instagram
+format: carousel
+scheduled_at: '2026-12-09T19:30:00+05:30'
+app: slipnote
+pillar: feature-spotlight
+text: 'Your widget, your way. Pick the front card colour (the note''s own paper, a preset, or any colour), rounded notes lined up with the name and sender, full-bleed so the note fills the card, and the greeting and Slip on one line.
+
+
+  Slipnote is in development. Join the waitlist, link in bio.
+
+
+  #slipnote #widgets #homescreen #android #handwrittennotes #doodle #buildinpublic'
+slides:
+- type: cover
+  kicker: Slipnote widgets
+  title: Make the widget *yours*
+- type: point
+  number: 1
+  title: Pick the *front card*
+  body: The note's own paper, a preset, or any colour you like.
+- type: point
+  number: 2
+  title: '*Rounded* notes'
+  body: The note lines up with the name and who sent it.
+- type: point
+  number: 3
+  title: Go *full-bleed*
+  body: The note fills the whole card.
+- type: point
+  number: 4
+  title: Hello, *Slip*
+  body: The greeting and Slip sit together on one line.
+- type: cta
+  title: Join the *waitlist*
+  body: Link in bio

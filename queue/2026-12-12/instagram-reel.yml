@@ -1,0 +1,73 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-12T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Stop shipping AI fixes without one test each. Only one of my three widget sizes worked.
+
+
+  My notes app''s home-screen widget comes in three sizes. Small worked; medium and large showed a loading error. The cause was one layout piece that home-screen widgets don''t allow. The fix was one swap, plus a test that checks every widget layout, so it can''t come back. By mid-November the app had 760 automated tests.
+
+
+  Why Your AI App Breaks, part 6 of 7. The fix-plus-test prompt is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Stop shipping AI fixes without one test each. Only one of my three widget sizes worked.
+  head: '*1 of 3* sizes worked'
+  react: shocked
+  react_at: three
+  card:
+    type: code
+    file: widget sizes
+    code: 'small → [[good:works]]
+
+      medium → [[bad:error]]
+
+      large → [[bad:error]]'
+    stamp: 2 BROKEN
+  tag: WHY IT BREAKS 6 OF 7
+- say: The home screen said it couldn't load the widget. The cause was one layout piece that home-screen widgets don't allow.
+  head: One piece *not allowed*
+  tag: THE CAUSE
+  card:
+    type: code
+    file: layout.txt
+    code: 'medium, large: [[bad:a piece widgets refuse]]
+
+      small: [[good:didn''t use it]]'
+- say: The fix was one swap, plus a test that checks every widget layout, so this bug can't come back.
+  head: Fix it, then *test it*
+  tag: THE HABIT
+  react: cheer
+  react_at: back
+  card:
+    type: code
+    file: fix.txt
+    code: 'fix: [[good:an allowed piece]]
+
+      test: [[good:every layout checked]]'
+- say: That habit adds up. By mid-November, the notes app had seven hundred and sixty automated tests, so ask your AI for one test with every fix.
+  head: '*760* tests later'
+  tag: REAL NUMBER
+  card:
+    type: code
+    file: tests.txt
+    code: '[[good:app + server + rules]]'
+    count:
+      to: 760
+      label: automated tests
+      at: 1.0
+- say: The fix-plus-test prompt is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 7 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story

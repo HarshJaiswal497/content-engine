@@ -1,0 +1,35 @@
+platform: instagram
+format: carousel
+scheduled_at: '2026-12-07T19:30:00+05:30'
+app: setalytix
+pillar: feature-spotlight
+text: 'Small things you feel in your thumb. Switching Charts and History used to feel jumpy, so it got a sliding switch. kg and lbs now flip instantly, and go back if the save fails. And a clipped arrow became a clean chevron.
+
+
+  Setalytix is free: app.setalytix.in (link in bio).
+
+
+  #setalytix #gymapp #workouttracker #fitnessapp #webapp #buildinpublic #uidesign'
+slides:
+- type: cover
+  kicker: Setalytix polish
+  title: Small things you *feel*
+- type: point
+  number: 1
+  title: A *sliding* switch
+  body: Charts and History felt jumpy to switch. Now a pill slides and the content slides in.
+- type: point
+  number: 2
+  title: kg/lbs flips *instantly*
+  body: No waiting for the save. If the save fails, it goes back.
+- type: point
+  number: 3
+  title: Tested *both ways*
+  body: 'Two tests cover it: the instant flip, and putting it back on failure.'
+- type: point
+  number: 4
+  title: A clipped arrow, *fixed*
+  body: The History arrow was cut off, so it became a clean chevron.
+- type: cta
+  title: Try it *free*
+  body: app.setalytix.in

@@ -1,0 +1,35 @@
+platform: instagram
+format: carousel
+scheduled_at: '2026-12-13T19:30:00+05:30'
+app: setalytix
+pillar: build-in-public
+text: 'Cardio already saved offline. I tested it in airplane mode and it synced fine. But the screen didn''t say so, while workouts showed a sync line. So cardio got the same "Offline. N waiting to sync" and "All saved" line. New screens should say what old screens say.
+
+
+  Setalytix is free: app.setalytix.in (link in bio).
+
+
+  #setalytix #gymapp #cardio #offlinefirst #workouttracker #buildinpublic #webapp'
+slides:
+- type: cover
+  kicker: Setalytix build log
+  title: Offline? It should *say so*
+- type: point
+  number: 1
+  title: It *worked* offline
+  body: I tested cardio in airplane mode. Saving and syncing worked.
+- type: point
+  number: 2
+  title: But it didn't *look* like it
+  body: Workouts showed a sync line. Cardio showed nothing.
+- type: point
+  number: 3
+  title: Now it *says so*
+  body: '"Offline. N waiting to sync", then "All saved", on cardio, the summary and Today.'
+- type: point
+  number: 4
+  title: New screens say what *old ones* say
+  body: People judge by what they see.
+- type: cta
+  title: Try it *free*
+  body: app.setalytix.in

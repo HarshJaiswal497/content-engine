@@ -1,0 +1,24 @@
+platform: linkedin
+format: image
+scheduled_at: '2026-12-13T09:15:00+05:30'
+app: setalytix
+pillar: lessons
+text: 'Test in airplane mode. Every time.
+
+
+  Setalytix cardio already worked offline. I turned on airplane mode, logged a session, and it saved and synced when I came back. But the screen didn''t say so. Workouts showed an "Offline. N waiting to sync" line. Cardio showed nothing, so it looked like it might be lost.
+
+
+  The same night, cardio got the same line on its screen, its summary and the Today card.
+
+
+  Two lessons: a new screen should say what the old screens say, and people judge by what they see, not by what the code does.
+
+
+  https://app.setalytix.in
+
+
+  #buildinpublic #offlinefirst #ux'
+slides:
+- type: big
+  title: Worked offline. *Didn't say so.*
