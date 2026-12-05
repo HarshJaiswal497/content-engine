@@ -1,0 +1,78 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-07T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Stop testing your AI app with one item, test with two.
+
+
+  Found this one in my own gym app. Today simply showed whichever split sat first in a list sorted newest first, and with 1 split nobody can tell, so it went unnoticed until the day a 2nd split arrived and quietly took over my Today screen. Small bug, wrong workout.
+
+
+  Reported at 13:53, fixed by about 14:12: now 1 split is marked active and the database won''t allow 2. I test every list with 0 items, 1 item, then 2.
+
+
+  Why Your AI App Breaks, part 1 of 7. The zero-one-two test is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Stop testing your AI app with one item, test with two.
+  head: Works with *one*, breaks with *two*
+  react: shocked
+  react_at: two
+  card:
+    type: code
+    file: splits.txt
+    code: '1 split → [[good:works]]
+
+      2 splits → [[bad:wrong one shows]]'
+    stamp: BROKE
+  tag: WHY IT BREAKS 1 OF 7
+- say: My gym app showed whichever split came first in the list. With one split, fine, then I added a second, and it quietly took over Today.
+  head: '"First in the list" *wins*'
+  tag: REAL BUG
+  card:
+    type: code
+    file: today.txt
+    code: 'Today shows: [[bad:first in the list]]
+
+      new split → [[bad:took over]]'
+- say: The fix was to make the choice on purpose. One split is marked active, and the app can't have two.
+  head: Make the choice *explicit*
+  tag: THE FIX
+  react: cheer
+  react_at: purpose
+  card:
+    type: flow
+    file: splits
+    nodes:
+    - title: Push/Pull/Legs
+      sub: active
+      lock: true
+    - title: Upper/Lower
+      sub: not active
+    note: Only one can be active.
+- say: So test every list with zero, one, and two items, and watch what changes when the second one arrives.
+  head: Test *0, 1, 2*
+  tag: THE TEST
+  card:
+    type: code
+    file: test.txt
+    code: '0 items → [[good:sensible empty screen?]]
+
+      1 item → [[good:works]]
+
+      2 items → [[good:still right?]]'
+- say: The zero-one-two test is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 2 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story

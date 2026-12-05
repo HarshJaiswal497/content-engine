@@ -1,0 +1,77 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-10T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Three states stop your app telling people they left a group they''re still in.
+
+
+  That one is real: for a moment my notes app''s widgets said I''d left a circle I was in. They checked the circle list before it had loaded, saw it empty, and decided I''d left. Now a circle only counts as left after the server confirms it. Ask your AI for three states on every list: loading, empty and error.
+
+
+  Why Your AI App Breaks, part 4 of 7. The three-state prompt is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Three states stop your app telling people they left a group they're still in.
+  head: 'Pov: *"you left"*'
+  react: shocked
+  react_at: left
+  card:
+    type: code
+    file: widget.txt
+    code: 'app: [[bad:You''re not in this circle]]
+
+      you: i''m literally in it'
+    stamp: WRONG
+  tag: WHY IT BREAKS 4 OF 7
+- say: That really happened on my notes app's widgets, for a moment. They checked my circles before the list had loaded, saw it empty, and decided I'd left.
+  head: It read an *empty* list
+  tag: REAL BUG
+  card:
+    type: code
+    file: circles.txt
+    code: 'circles at app start: [[bad:(nothing yet)]]
+
+      widget decides: [[bad:you left]]'
+- say: Empty and not loaded yet are different answers. Now a circle only counts as left after the server confirms it.
+  head: Empty is not *not loaded*
+  tag: THE FIX
+  react: cheer
+  react_at: confirms
+  card:
+    type: flow
+    file: before acting
+    nodes:
+    - title: Not loaded
+      sub: wait
+    - title: Server answer
+      sub: confirmed
+      lock: true
+    - title: Then act
+      sub: left, or still in
+    note: Never act on a list that hasn't loaded.
+- say: 'So for every list, ask your AI for three states: loading, empty, and error, and what the screen shows for each.'
+  head: Ask for *3 states*
+  tag: THE PROMPT
+  card:
+    type: code
+    file: prompt.txt
+    code: '[[good:loading]] → show it''s loading
+
+      [[good:empty]] → only when confirmed
+
+      [[good:error]] → say so, offer retry'
+- say: The three-state prompt is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 5 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story

@@ -1,0 +1,76 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-08T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Four easy reasons can make your AI app pass a test it should fail.
+
+
+  The real story: before building my notes app, I tested whether a home-screen widget updates with the app swiped away. It passed, while the phone was charging. Charging can relax background limits, so I ran it again unplugged. It still worked, in about 6.5 seconds. Ask what else could explain a pass before you believe it.
+
+
+  Why Your AI App Breaks, part 2 of 7. The rule-out list is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Four easy reasons can make your AI app pass a test it should fail.
+  head: 'Pov: *"it works!"*'
+  react: shocked
+  react_at: fail
+  card:
+    type: code
+    file: chat.txt
+    code: 'AI: [[good:test passed ✅]]
+
+      you: was the phone charging?
+
+      AI: [[bad:…next question]]'
+    stamp: NOT PROVEN
+  tag: WHY IT BREAKS 2 OF 7
+- say: My notes app had to update a home-screen widget with the app swiped away. The first test passed, while the phone was charging.
+  head: It passed, *plugged in*
+  tag: REAL TEST
+  card:
+    type: code
+    file: test-1.txt
+    code: 'app swiped away → widget updated [[good:✓]]
+
+      phone: [[bad:charging]]'
+- say: Charging can relax a phone's background limits, so I ran it again unplugged. It still worked, in about six and a half seconds.
+  head: Run it *unplugged*
+  tag: RULED OUT
+  react: cheer
+  react_at: worked
+  card:
+    type: code
+    file: test-2.txt
+    code: unplugged → widget updated [[good:✓]]
+    big: ~6.5 s
+    sub: Now the pass means something.
+- say: 'Before you believe a pass, check the easy reasons: charging, Wi-Fi only, logged in as yourself, or old saved data.'
+  head: Rule out the *easy* reason
+  tag: THE LIST
+  card:
+    type: code
+    file: rule-out.txt
+    code: '[[bad:charging]]
+
+      [[bad:Wi-Fi only]]
+
+      [[bad:logged in as you]]
+
+      [[bad:old saved data]]'
+    pill: CHECK FIRST
+- say: The rule-out list is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 3 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story

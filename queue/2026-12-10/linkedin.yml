@@ -1,0 +1,46 @@
+platform: linkedin
+format: carousel
+scheduled_at: '2026-12-10T09:15:00+05:30'
+app: setalytix
+pillar: engineering-deep-dive
+text: 'Offline sync looks simple until you list what can go wrong.
+
+
+  Setalytix saves every set on the phone first, because gyms have bad signal. Then it syncs in the background. Three cases it guards against:
+
+
+  1. A retry must never make a duplicate. The phone creates each set''s ID itself, so sending it twice is the same set.
+
+
+  2. You edit a set while it''s uploading. It''s marked as synced only if it wasn''t changed mid-upload, so the edit still goes up.
+
+
+  3. You delete a cardio activity while a session using it hasn''t synced. The server would reject it forever. Now it retries once without that link, and the session is kept. Three sync tests cover it.
+
+
+  Case 3 was caught in design, before any user hit it.
+
+
+  https://app.setalytix.in
+
+
+  #buildinpublic #offlinefirst #webdev'
+slides:
+- type: cover
+  kicker: Offline sync
+  title: '*3 ways* sync goes wrong'
+- type: point
+  number: 1
+  title: No *duplicates*
+  body: The phone creates each ID, so a retry is the same set, not a new one.
+- type: point
+  number: 2
+  title: Edited *mid-upload*
+  body: Marked synced only if it didn't change while uploading.
+- type: point
+  number: 3
+  title: A *deleted* link
+  body: Retry once without the link. The session is kept. Three tests cover it.
+- type: cta
+  title: Try it *free*
+  body: app.setalytix.in

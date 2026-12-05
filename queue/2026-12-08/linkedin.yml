@@ -1,0 +1,48 @@
+platform: linkedin
+format: carousel
+scheduled_at: '2026-12-08T09:15:00+05:30'
+app: slipnote
+pillar: engineering-deep-dive
+text: 'Three widget bugs, three fixes, three tests.
+
+
+  Building Slipnote''s home-screen widgets, these were the ones that taught me most:
+
+
+  1. Medium and large widgets said they couldn''t load; small worked. They used a layout piece home-screen widgets don''t allow. Swapped it, and a test now checks every widget layout.
+
+
+  2. Widgets briefly said "You''re not in this circle" on a circle I was in. They had checked a circle list that hadn''t loaded yet. Now a circle counts as left only after the server confirms it.
+
+
+  3. Tapping a note opened it, but only while the app was in recent apps. From a cold start the link was rejected at sign-in. Now only the in-app part is passed on, with tests.
+
+
+  Every one came from using the widget on a real phone, not from reading code.
+
+
+  Slipnote is in development. Waitlist:
+
+  https://harshjaiswal497.github.io/content-engine/slipnote/
+
+
+  #buildinpublic #android #flutter'
+slides:
+- type: cover
+  kicker: Widget bugs
+  title: '*3 bugs*, 3 fixes, 3 tests'
+- type: point
+  number: 1
+  title: '*2 of 3* sizes failed'
+  body: Medium and large used a layout piece widgets don't allow. A test now checks every layout.
+- type: point
+  number: 2
+  title: '"You''re *not* in this circle"'
+  body: The widget read a list that hadn't loaded. Now it waits for the server's answer.
+- type: point
+  number: 3
+  title: Cold start, *wrong screen*
+  body: Sign-in rejected the full link. Now only the in-app part is passed on.
+- type: cta
+  title: Follow the *build*
+  body: Slipnote is in development.
