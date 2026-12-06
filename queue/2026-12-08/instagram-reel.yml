@@ -83,3 +83,12 @@ slides:
 video:
   kind: teach
   tone: story
+cover:
+  words:
+  - 3 THINGS
+  - YOUR FIRST
+  - '*PROMPT*'
+  layout: face
+  pose: thinking
+  side: right
+  kicker: Build With AI · 2/7

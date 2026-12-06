@@ -85,3 +85,12 @@ slides:
 video:
   kind: teach
   tone: story
+cover:
+  words:
+  - AI BROKE
+  - WHAT WORKED
+  - '*2 LINES*'
+  layout: face
+  pose: whyyy-godd
+  side: right
+  kicker: Build With AI · 3/7

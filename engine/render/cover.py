@@ -71,6 +71,10 @@ def _headline(post) -> str:
     for sl in post.data.get("slides") or []:
         if sl.get("title"):
             return str(sl["title"])
+    if v.get("kind") == "teach":   # teach Reels have no slide title: use the first slide's on-screen heading
+        for sl in post.data.get("slides") or []:
+            if sl.get("head"):
+                return str(sl["head"])
     if v.get("hook"):
         return str(v["hook"])
     if v.get("title"):

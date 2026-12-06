@@ -85,3 +85,12 @@ slides:
 video:
   kind: teach
   tone: story
+cover:
+  words:
+  - STOP
+  - COMPARING
+  - '*AI TOOLS*'
+  layout: face
+  pose: dissapointed
+  side: right
+  kicker: Build With AI · 4/7

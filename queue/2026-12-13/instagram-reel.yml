@@ -82,3 +82,12 @@ slides:
 video:
   kind: teach
   tone: story
+cover:
+  words:
+  - FIRST
+  - 10 USERS
+  - '*NOT LAUNCH*'
+  layout: face
+  pose: thinking
+  side: right
+  kicker: Build With AI · 7/7

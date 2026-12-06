@@ -89,3 +89,12 @@ slides:
 video:
   kind: teach
   tone: story
+cover:
+  words:
+  - 2 CLICKS
+  - SHOW YOUR
+  - '*SECRET KEYS*'
+  layout: face
+  pose: shocked
+  side: right
+  kicker: Build With AI · 1/7

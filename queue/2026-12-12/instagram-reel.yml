@@ -78,3 +78,12 @@ slides:
 video:
   kind: teach
   tone: story
+cover:
+  words:
+  - FREE TO
+  - BUILD?
+  - '*3 COSTS*'
+  layout: face
+  pose: surprised
+  side: right
+  kicker: Build With AI · 6/7

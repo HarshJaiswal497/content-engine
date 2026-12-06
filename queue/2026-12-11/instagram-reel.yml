@@ -83,3 +83,12 @@ slides:
 video:
   kind: teach
   tone: story
+cover:
+  words:
+  - STUCK
+  - 2 HOURS?
+  - '*RESTART*'
+  layout: face
+  pose: sad-pout
+  side: right
+  kicker: Build With AI · 5/7
