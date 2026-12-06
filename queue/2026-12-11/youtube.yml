@@ -7,14 +7,14 @@ video:
   kind: same_as
   post: instagram-reel
 youtube:
-  title: 'Vibe coding: paste the log, don''t describe the bug'
-  description: 'Why Your AI App Breaks, part 5 of 7: how one line in my server''s log found a bug, and where to find the log for any app. Where to find the log is free, link in my bio.
+  title: AI Bug Stuck for Hours? Do This (Vibe Coding)
+  description: 'Stuck on the same AI bug for two hours? Stop fixing it. Why restarting beats endless patching, a two-line reset, and how scrapping my first plan made my notes app better. The phase plan template is free, link in my bio.
+
 
     #Shorts #vibecoding #buildwithai'
   tags:
+  - ai coding bugs
   - vibe coding
-  - build with ai
-  - debugging
-  - error logs
-  - first app
+  - fix ai bug
+  - build an app with ai
   - beginner

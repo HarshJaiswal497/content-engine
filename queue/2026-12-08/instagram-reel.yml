@@ -3,66 +3,75 @@ format: reel
 scheduled_at: '2026-12-08T12:30:00+05:30'
 app: personal
 pillar: lessons
-text: 'Four easy reasons can make your AI app pass a test it should fail.
+text: 'Three things in your first prompt decide if your AI app works.
 
 
-  The real story: before building my notes app, I tested whether a home-screen widget updates with the app swiped away. It passed, while the phone was charging. Charging can relax background limits, so I ran it again unplugged. It still worked, in about 6.5 seconds. Ask what else could explain a pass before you believe it.
+  Guides for building with AI keep naming the same cause: the idea is too broad. Write one sentence with who it is for, the one thing it does and what it leaves out, then build only that and run it. I did this with my notes app: I tested the riskiest part, a home-screen widget, first, so a dead idea would die on day one.
 
 
-  Why Your AI App Breaks, part 2 of 7. The rule-out list is free, link in my bio. Comment if it helped, or DM me your doubts.
+  Build With AI, part 2 of 7. The one-page idea check is free, link in my bio. Comment if it helped, or DM me your doubts.
 
 
   #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
 slides:
-- say: Four easy reasons can make your AI app pass a test it should fail.
-  head: 'Pov: *"it works!"*'
+- say: Three things in your first prompt decide if your AI app works.
+  head: '*Three things* in prompt one'
+  tag: THE FEAR · 2 OF 7
   react: shocked
-  react_at: fail
+  react_at: fails
   card:
     type: code
-    file: chat.txt
-    code: 'AI: [[good:test passed ✅]]
+    file: chat
+    code: 'you: build me a project management app
 
-      you: was the phone charging?
-
-      AI: [[bad:…next question]]'
-    stamp: NOT PROVEN
-  tag: WHY IT BREAKS 2 OF 7
-- say: My notes app had to update a home-screen widget with the app swiped away. The first test passed, while the phone was charging.
-  head: It passed, *plugged in*
-  tag: REAL TEST
+      AI: [[bad:builds everything, nothing works]]'
+    stamp: TOO BIG
+- say: Guides for building with AI keep naming the same cause. The idea is too broad, not the code.
+  head: Too broad *breaks*
+  tag: RESEARCH
   card:
     type: code
-    file: test-1.txt
-    code: 'app swiped away → widget updated [[good:✓]]
+    file: scope
+    code: 'Too broad: project management app [[bad:✗]]
 
-      phone: [[bad:charging]]'
-- say: Charging can relax a phone's background limits, so I ran it again unplugged. It still worked, in about six and a half seconds.
-  head: Run it *unplugged*
-  tag: RULED OUT
+      Smaller: add a task and tick it off [[good:✓]]'
+- say: So write one sentence with three parts. Who it is for, the one thing it does, and what it leaves out.
+  head: One sentence *scope*
+  tag: THE FIX
   react: cheer
-  react_at: worked
+  react_at: sentence
   card:
     type: code
-    file: test-2.txt
-    code: unplugged → widget updated [[good:✓]]
-    big: ~6.5 s
-    sub: Now the pass means something.
-- say: 'Before you believe a pass, check the easy reasons: charging, Wi-Fi only, logged in as yourself, or old saved data.'
-  head: Rule out the *easy* reason
-  tag: THE LIST
+    file: idea.txt
+    code: 'for [[good:who]]
+
+      does [[good:one thing]]
+
+      leaves out [[good:the rest]]'
+- say: Then ask the AI to build only that, and run it before you add anything else.
+  head: Build it, *then run it*
+  tag: THE STEP
+  card:
+    type: flow
+    file: loop
+    nodes:
+    - title: Prompt
+      sub: one small thing
+    - title: Run it
+      sub: does it work?
+    - title: Next
+      sub: only then add more
+    note: Small steps, always run.
+- say: I did this with my notes app. I tested the riskiest part first, a home-screen widget, so a dead idea would die on day one.
+  head: Riskiest part *first*
+  tag: MY BUILD
   card:
     type: code
-    file: rule-out.txt
-    code: '[[bad:charging]]
+    file: my notes app
+    code: 'day 1: [[good:widget test]]
 
-      [[bad:Wi-Fi only]]
-
-      [[bad:logged in as you]]
-
-      [[bad:old saved data]]'
-    pill: CHECK FIRST
-- say: The rule-out list is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 3 tomorrow.
+      risky part first, not last'
+- say: The one-page idea check is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 3 tomorrow.
   head: Free guide in *bio*
   tag: FREE
   react: point_down

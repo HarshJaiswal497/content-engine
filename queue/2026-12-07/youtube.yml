@@ -7,14 +7,14 @@ video:
   kind: same_as
   post: instagram-reel
 youtube:
-  title: 'Vibe coding: works with 1 item, breaks with 2'
-  description: 'Why Your AI App Breaks, part 1 of 7: a real bug from my gym app that only showed up with a second item, and the test that catches it. The zero-one-two test is free, link in my bio.
+  title: 'Vibe Coding Danger: Your AI App May Leak Keys'
+  description: 'Two clicks can show a stranger your AI app''s secret keys. What researchers keep finding in AI-built apps, the one rule that fixes it, and a prompt to check yours. The key-safety checklist is free, link in my bio.
+
 
     #Shorts #vibecoding #buildwithai'
   tags:
   - vibe coding
-  - build with ai
-  - app bugs
-  - testing
-  - first app
+  - ai app security
+  - api keys
+  - build an app with ai
   - beginner

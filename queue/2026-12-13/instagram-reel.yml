@@ -3,62 +3,74 @@ format: reel
 scheduled_at: '2026-12-13T12:30:00+05:30'
 app: personal
 pillar: lessons
-text: 'Six tests to run before you tell anyone your AI app works.
+text: 'Your first ten users won''t come from launch day.
 
 
-  The whole series on one page: test with zero, one and two items; rule out the easy reason; open from a cold start; ask for loading, empty and error; read the log; and turn every fix into a test.
+  Founders keep saying the same thing: the first ten users come from direct effort, not from launch day. Start with people you already know, go where your audience already hangs out, and talk to every one of them. My gym app had 558 visitors in 30 days and almost no signups, and the first fix was a sign-in wall I only saw when I opened it like a stranger.
 
 
-  Why Your AI App Breaks, part 7 of 7. The six-test checklist is free, link in my bio. Comment if it helped, or DM me your doubts.
+  Build With AI, part 7 of 7. The first-week launch checklist is free, link in my bio. Comment if it helped, or DM me your doubts.
 
 
   #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
 slides:
-- say: Six tests to run before you tell anyone your AI app works.
-  head: '*6 tests* before "it works"'
-  react: excited
-  react_at: Six
+- say: Your first ten users won't come from launch day.
+  head: Launch day *won't* do it
+  tag: THE FEAR · 7 OF 7
+  react: shocked
+  react_at: launch
   card:
     type: code
-    file: checklist.txt
-    code: '[[good:before you share it]]'
-    big: 6 tests
-    sub: each from a real bug
-  tag: WHY IT BREAKS 7 OF 7
-- say: One, test with zero, one and two items. Two, rule out the easy reason, like a charging phone.
-  head: Two items, *easy reasons*
-  tag: TESTS 1 AND 2
+    file: launch day
+    code: posted everywhere → [[bad:0 users]]
+    stamp: SILENCE
+- say: Founders keep saying the same thing. The first ten users come from direct effort, not from a big launch.
+  head: Effort beats *a launch*
+  tag: RESEARCH
   card:
-    type: flow
-    file: the checklist
-    nodes:
-    - title: 1 Zero, one, two
-    - title: 2 Rule it out
-    note: A pass you can't explain proves nothing.
-- say: Three, open it from a cold start. Four, ask for loading, empty and error.
-  head: Cold start, *3 states*
-  tag: TESTS 3 AND 4
-  card:
-    type: flow
-    file: the checklist
-    nodes:
-    - title: 3 Cold start
-    - title: 4 Three states
-    note: Every door, every state.
-- say: Five, paste the log, not a description. Six, every fix gets a test, so the bug can't come back.
-  head: The log, then *a test*
-  tag: TESTS 5 AND 6
+    type: code
+    file: founders say
+    code: 'first 10 users → [[good:direct effort]]
+
+      not → [[bad:launch day]]'
+- say: Step one, ask people you already know. Step two, go where your audience already hangs out. Step three, talk to every user.
+  head: Three steps to *ten*
+  tag: THE PLAN
   react: cheer
-  react_at: test
+  react_at: three
   card:
     type: flow
-    file: the checklist
+    file: first 10
     nodes:
-    - title: 5 Read the log
-    - title: 6 Fix + test
-      lock: true
-    note: That's the whole series.
-- say: The six-test checklist is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for the next series.
+    - title: People you know
+      sub: ask first
+    - title: Where they hang out
+      sub: join in
+    - title: Talk to each
+      sub: every user
+    note: Talk first. Promote later.
+- say: Then open your app like a stranger. A sign-in wall in front of everything can send people away.
+  head: Open it *like a stranger*
+  tag: THE CHECK
+  card:
+    type: code
+    file: stranger test
+    code: 'first screen → [[bad:sign-in wall]]
+
+      visitors leave'
+- say: My gym app had five hundred and fifty-eight visitors in thirty days and almost no signups. The first thing I found was a sign-in wall.
+  head: '*558* visitors, few signups'
+  tag: MY BUILD
+  card:
+    type: code
+    file: my gym app
+    code: '558 visitors / 30 days
+
+      [[bad:almost no signups]]
+
+      first find: [[bad:sign-in wall]]'
+    stamp: REAL
+- say: The first-week launch checklist is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for more beginner builds.
   head: Free guide in *bio*
   tag: FREE
   react: point_down

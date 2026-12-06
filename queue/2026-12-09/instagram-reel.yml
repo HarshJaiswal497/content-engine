@@ -3,69 +3,77 @@ format: reel
 scheduled_at: '2026-12-09T12:30:00+05:30'
 app: personal
 pillar: lessons
-text: 'Stop letting AI test only one of the two ways your app opens.
+text: 'Two lines in your prompt stop AI breaking what already worked.
 
 
-  In my notes app, tapping a note on the home-screen widget opened it, but only while the app sat in recent apps. From a cold start it landed on the wrong screen: the tap went through sign-in first, and the link got rejected there. The fix passes only the part the app needs, with tests. Now I close the app fully and open it from every door.
+  Beginner guides warn about the same loop: the AI adds a feature, something old stops working, and you never run it between changes. Tell it what must not change, ask for one change at a time, and test after each. In my notes app a fix worked from recent apps but landed on the wrong screen from a cold start, so now I close the app fully and open it every way.
 
 
-  Why Your AI App Breaks, part 3 of 7. The cold-start test is free, link in my bio. Comment if it helped, or DM me your doubts.
+  Build With AI, part 3 of 7. The bug report template is free, link in my bio. Comment if it helped, or DM me your doubts.
 
 
   #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
 slides:
-- say: Stop letting AI test only one of the two ways your app opens.
-  head: Test *2 ways* to open
-  react: thinking
-  react_at: cold
+- say: Two lines in your prompt stop AI breaking what already worked.
+  head: '*Two lines* stop the breaks'
+  tag: THE FEAR · 3 OF 7
+  react: shocked
+  react_at: break
   card:
     type: code
-    file: open.txt
+    file: chat
+    code: 'you: add dark mode
+
+      AI: done ✅
+
+      login: [[bad:broken]]'
+    stamp: BROKE
+- say: Beginner guides warn about the same loop. The AI adds a feature, something old stops working, and nobody runs the app in between.
+  head: The *add-and-break* loop
+  tag: RESEARCH
+  card:
+    type: flow
+    file: the loop
+    nodes:
+    - title: Add feature
+      sub: AI writes it
+    - title: No test
+      sub: nobody runs it
+      lock: false
+    - title: Old thing broke
+      sub: found later
+    note: Run the app after every change.
+- say: Line one, say what must not change. For example, keep login and the saved data exactly as they are.
+  head: Say what must *stay*
+  tag: THE FIX
+  react: cheer
+  react_at: stay
+  card:
+    type: code
+    file: prompt
+    code: 'Add dark mode.
+
+      [[good:Do not change]] login or saved data.'
+- say: Line two, ask for one change at a time, then test it before the next prompt.
+  head: One change, *one test*
+  tag: THE HABIT
+  card:
+    type: code
+    file: habit
+    code: '1 change → [[good:test]]
+
+      1 change → [[good:test]]'
+- say: In my notes app, a fix worked from recent apps but landed on the wrong screen from a cold start. Now I close the app fully and open it every way.
+  head: Test every *door*
+  tag: MY BUILD
+  card:
+    type: code
+    file: my notes app
     code: 'from recent apps → [[good:right screen]]
 
       cold start → [[bad:wrong screen]]'
     stamp: CAUGHT
-  tag: WHY IT BREAKS 3 OF 7
-- say: In my notes app, tapping a note on the widget opened it, but only if the app was still in recent apps. From a cold start, it landed on the wrong screen.
-  head: Same tap, *wrong screen*
-  tag: REAL BUG
-  card:
-    type: code
-    file: widget-tap.txt
-    code: 'tap note on widget
-
-      → [[bad:circles list]]  (expected: the note)'
-- say: On a cold start, the tap went through sign-in first, and the whole link got rejected there. The fix kept only the part the app needed, plus tests.
-  head: Sign-in *ate* the link
-  tag: THE CAUSE
-  react: cheer
-  react_at: fix
-  card:
-    type: flow
-    file: cold start
-    nodes:
-    - title: Widget tap
-      sub: full link
-    - title: Sign-in
-      sub: rejected it
-    - title: The note
-      sub: never reached
-    note: 'Fix: pass only the in-app part.'
-- say: 'So close the app fully, then open it from every door: the icon, a notification, a widget, and a shared link.'
-  head: Open it from *every door*
-  tag: THE TEST
-  card:
-    type: code
-    file: doors.txt
-    code: '[[good:app icon]]
-
-      [[good:notification]]
-
-      [[good:widget]]
-
-      [[good:shared link]]'
-    pill: AFTER A FULL CLOSE
-- say: The cold-start test is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 4 tomorrow.
+- say: The bug report template is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 4 tomorrow.
   head: Free guide in *bio*
   tag: FREE
   react: point_down

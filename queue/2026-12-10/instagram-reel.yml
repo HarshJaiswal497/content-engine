@@ -3,67 +3,77 @@ format: reel
 scheduled_at: '2026-12-10T12:30:00+05:30'
 app: personal
 pillar: lessons
-text: 'Three states stop your app telling people they left a group they''re still in.
+text: 'Stop comparing ten AI tools, one small app this weekend teaches more.
 
 
-  That one is real: for a moment my notes app''s widgets said I''d left a circle I was in. They checked the circle list before it had loaded, saw it empty, and decided I''d left. Now a circle only counts as left after the server confirms it. Ask your AI for three states on every list: loading, empty and error.
+  The biggest beginner mistake is shopping for tools instead of building. Roughly there are three kinds: a chat assistant to shape the idea, an app builder for speed, and a coding agent when you want control. Pick one and finish one small app before you switch. My own stack: Claude Code for the code, GitHub to ship, Cloudflare, Firebase or Supabase to host.
 
 
-  Why Your AI App Breaks, part 4 of 7. The three-state prompt is free, link in my bio. Comment if it helped, or DM me your doubts.
+  Build With AI, part 4 of 7. My tool list is free, link in my bio. Comment if it helped, or DM me your doubts.
 
 
   #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
 slides:
-- say: Three states stop your app telling people they left a group they're still in.
-  head: 'Pov: *"you left"*'
-  react: shocked
-  react_at: left
+- say: Stop comparing ten AI tools. One small app this weekend teaches you more.
+  head: Stop *tool shopping*
+  tag: THE FEAR · 4 OF 7
+  react: thinking
+  react_at: comparing
   card:
     type: code
-    file: widget.txt
-    code: 'app: [[bad:You''re not in this circle]]
+    file: tabs
+    code: '10 tabs of tool reviews
 
-      you: i''m literally in it'
-    stamp: WRONG
-  tag: WHY IT BREAKS 4 OF 7
-- say: That really happened on my notes app's widgets, for a moment. They checked my circles before the list had loaded, saw it empty, and decided I'd left.
-  head: It read an *empty* list
-  tag: REAL BUG
+      0 apps built'
+    stamp: STUCK
+- say: Guides for beginners say the same thing. The biggest mistake is shopping for tools instead of building something.
+  head: Building beats *browsing*
+  tag: RESEARCH
   card:
     type: code
-    file: circles.txt
-    code: 'circles at app start: [[bad:(nothing yet)]]
+    file: advice
+    code: 'pick [[good:one tool]]
 
-      widget decides: [[bad:you left]]'
-- say: Empty and not loaded yet are different answers. Now a circle only counts as left after the server confirms it.
-  head: Empty is not *not loaded*
-  tag: THE FIX
-  react: cheer
-  react_at: confirms
+      pick [[good:one small project]]
+
+      finish it'
+- say: There are three kinds. A chat assistant to shape your idea, an app builder for speed, and a coding agent when you want control.
+  head: Three kinds of *tools*
+  tag: THE MAP
   card:
     type: flow
-    file: before acting
+    file: three kinds
     nodes:
-    - title: Not loaded
-      sub: wait
-    - title: Server answer
-      sub: confirmed
-      lock: true
-    - title: Then act
-      sub: left, or still in
-    note: Never act on a list that hasn't loaded.
-- say: 'So for every list, ask your AI for three states: loading, empty, and error, and what the screen shows for each.'
-  head: Ask for *3 states*
-  tag: THE PROMPT
+    - title: Chat
+      sub: shape the idea
+    - title: App builder
+      sub: speed
+    - title: Coding agent
+      sub: control
+    note: Pick by what you want to control.
+- say: Pick one. Finish one small app. Only then decide if you need to switch.
+  head: Finish, *then switch*
+  tag: THE RULE
+  react: cheer
+  react_at: Finish
   card:
     type: code
-    file: prompt.txt
-    code: '[[good:loading]] → show it''s loading
+    file: rule
+    code: 'one tool → one app → [[good:finished]]
 
-      [[good:empty]] → only when confirmed
+      then compare'
+- say: My own stack is Claude Code for the code, GitHub to ship it, and Cloudflare, Firebase or Supabase to host.
+  head: My *real* stack
+  tag: MY BUILD
+  card:
+    type: code
+    file: my stack
+    code: 'code: [[good:Claude Code]]
 
-      [[good:error]] → say so, offer retry'
-- say: The three-state prompt is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 5 tomorrow.
+      ship: [[good:GitHub]]
+
+      host: [[good:Cloudflare / Firebase / Supabase]]'
+- say: My tool list is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 5 tomorrow.
   head: Free guide in *bio*
   tag: FREE
   react: point_down
