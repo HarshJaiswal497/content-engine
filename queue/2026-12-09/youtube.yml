@@ -1,0 +1,20 @@
+platform: youtube
+format: short
+scheduled_at: '2026-12-09T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: 'Vibe Coding: 2 Lines Stop AI Breaking Your App'
+  description: 'Two lines in your prompt stop AI breaking what already worked. The add-and-break loop, how to tell your AI what must not change, and the real bug that only showed up from a cold start in my notes app. The bug report template is free, link in my bio.
+
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - vibe coding
+  - ai app keeps breaking
+  - ai coding bugs
+  - build an app with ai
+  - beginner

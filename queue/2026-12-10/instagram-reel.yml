@@ -1,0 +1,96 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-10T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Stop comparing ten AI tools, one small app this weekend teaches more.
+
+
+  The biggest beginner mistake is shopping for tools instead of building. Roughly there are three kinds: a chat assistant to shape the idea, an app builder for speed, and a coding agent when you want control. Pick one and finish one small app before you switch. My own stack: Claude Code for the code, GitHub to ship, Cloudflare, Firebase or Supabase to host.
+
+
+  Build With AI, part 4 of 7. My tool list is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Stop comparing ten AI tools. One small app this weekend teaches you more.
+  head: Stop *tool shopping*
+  tag: THE FEAR · 4 OF 7
+  react: thinking
+  react_at: comparing
+  card:
+    type: code
+    file: tabs
+    code: '10 tabs of tool reviews
+
+      0 apps built'
+    stamp: STUCK
+- say: Guides for beginners say the same thing. The biggest mistake is shopping for tools instead of building something.
+  head: Building beats *browsing*
+  tag: RESEARCH
+  card:
+    type: code
+    file: advice
+    code: 'pick [[good:one tool]]
+
+      pick [[good:one small project]]
+
+      finish it'
+- say: There are three kinds. A chat assistant to shape your idea, an app builder for speed, and a coding agent when you want control.
+  head: Three kinds of *tools*
+  tag: THE MAP
+  card:
+    type: flow
+    file: three kinds
+    nodes:
+    - title: Chat
+      sub: shape the idea
+    - title: App builder
+      sub: speed
+    - title: Coding agent
+      sub: control
+    note: Pick by what you want to control.
+- say: Pick one. Finish one small app. Only then decide if you need to switch.
+  head: Finish, *then switch*
+  tag: THE RULE
+  react: cheer
+  react_at: Finish
+  card:
+    type: code
+    file: rule
+    code: 'one tool → one app → [[good:finished]]
+
+      then compare'
+- say: My own stack is Claude Code for the code, GitHub to ship it, and Cloudflare, Firebase or Supabase to host.
+  head: My *real* stack
+  tag: MY BUILD
+  card:
+    type: code
+    file: my stack
+    code: 'code: [[good:Claude Code]]
+
+      ship: [[good:GitHub]]
+
+      host: [[good:Cloudflare / Firebase / Supabase]]'
+- say: My tool list is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 5 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - STOP
+  - COMPARING
+  - '*AI TOOLS*'
+  layout: face
+  pose: dissapointed
+  side: right
+  kicker: Build With AI · 4/7

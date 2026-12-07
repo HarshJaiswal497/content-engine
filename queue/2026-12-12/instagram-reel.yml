@@ -1,0 +1,89 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-12T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Your AI app is free to build, until you hit these three costs.
+
+
+  Most AI builder plans cap how many prompts you get per day or month, so the first thing you hit is a limit, not a bill. Free hosting plans are made for small traffic, and a custom domain is usually the first thing you really pay for. My portfolio runs on free plans so far, with no custom domain yet, so it costs me nothing.
+
+
+  Build With AI, part 6 of 7. My portfolio-building workflow is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Your AI app is free to build, until you hit these three costs.
+  head: Free *until* when?
+  tag: THE FEAR · 6 OF 7
+  react: thinking
+  react_at: free
+  card:
+    type: code
+    file: cost
+    code: 'start: [[good:free]]
+
+      then: [[bad:???]]'
+    stamp: HIDDEN COST?
+- say: Most AI builder plans cap how many prompts you get per day or month. The first thing you hit is a limit, not a bill.
+  head: You hit a *limit* first
+  tag: RESEARCH
+  card:
+    type: code
+    file: plan limits
+    code: 'daily prompts → [[bad:capped]]
+
+      monthly prompts → [[bad:capped]]'
+- say: Free hosting plans are made for small traffic. That is fine while only a few people visit.
+  head: Free hosting is *small*
+  tag: HOSTING
+  card:
+    type: code
+    file: hosting
+    code: 'few visitors → [[good:free plan ok]]
+
+      big traffic → [[bad:check limits]]'
+- say: A custom domain name is usually the first thing you really pay for.
+  head: The domain is *the bill*
+  tag: FIRST COST
+  react: cheer
+  react_at: domain
+  card:
+    type: code
+    file: domain
+    code: 'yourapp.com → [[bad:you pay]]
+
+      yourapp.pages.dev → [[good:free]]'
+- say: My portfolio runs on free plans so far, with no custom domain yet, so it costs me nothing.
+  head: Mine costs *nothing*, so far
+  tag: MY BUILD
+  card:
+    type: code
+    file: my portfolio
+    code: 'hosting: [[good:free plan]]
+
+      domain: [[bad:not yet]]
+
+      cost so far: [[good:nothing]]'
+- say: My portfolio-building workflow is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 7 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - FREE TO
+  - BUILD?
+  - '*3 COSTS*'
+  layout: face
+  pose: surprised
+  side: right
+  kicker: Build With AI · 6/7

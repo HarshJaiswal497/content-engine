@@ -1,0 +1,94 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-08T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Three things in your first prompt decide if your AI app works.
+
+
+  Guides for building with AI keep naming the same cause: the idea is too broad. Write one sentence with who it is for, the one thing it does and what it leaves out, then build only that and run it. I did this with my notes app: I tested the riskiest part, a home-screen widget, first, so a dead idea would die on day one.
+
+
+  Build With AI, part 2 of 7. The one-page idea check is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Three things in your first prompt decide if your AI app works.
+  head: '*Three things* in prompt one'
+  tag: THE FEAR · 2 OF 7
+  react: shocked
+  react_at: fails
+  card:
+    type: code
+    file: chat
+    code: 'you: build me a project management app
+
+      AI: [[bad:builds everything, nothing works]]'
+    stamp: TOO BIG
+- say: Guides for building with AI keep naming the same cause. The idea is too broad, not the code.
+  head: Too broad *breaks*
+  tag: RESEARCH
+  card:
+    type: code
+    file: scope
+    code: 'Too broad: project management app [[bad:✗]]
+
+      Smaller: add a task and tick it off [[good:✓]]'
+- say: So write one sentence with three parts. Who it is for, the one thing it does, and what it leaves out.
+  head: One sentence *scope*
+  tag: THE FIX
+  react: cheer
+  react_at: sentence
+  card:
+    type: code
+    file: idea.txt
+    code: 'for [[good:who]]
+
+      does [[good:one thing]]
+
+      leaves out [[good:the rest]]'
+- say: Then ask the AI to build only that, and run it before you add anything else.
+  head: Build it, *then run it*
+  tag: THE STEP
+  card:
+    type: flow
+    file: loop
+    nodes:
+    - title: Prompt
+      sub: one small thing
+    - title: Run it
+      sub: does it work?
+    - title: Next
+      sub: only then add more
+    note: Small steps, always run.
+- say: I did this with my notes app. I tested the riskiest part first, a home-screen widget, so a dead idea would die on day one.
+  head: Riskiest part *first*
+  tag: MY BUILD
+  card:
+    type: code
+    file: my notes app
+    code: 'day 1: [[good:widget test]]
+
+      risky part first, not last'
+- say: The one-page idea check is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 3 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - 3 THINGS
+  - YOUR FIRST
+  - '*PROMPT*'
+  layout: face
+  pose: thinking
+  side: right
+  kicker: Build With AI · 2/7

@@ -1,0 +1,96 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-09T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Two lines in your prompt stop AI breaking what already worked.
+
+
+  Beginner guides warn about the same loop: the AI adds a feature, something old stops working, and you never run it between changes. Tell it what must not change, ask for one change at a time, and test after each. In my notes app a fix worked from recent apps but landed on the wrong screen from a cold start, so now I close the app fully and open it every way.
+
+
+  Build With AI, part 3 of 7. The bug report template is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Two lines in your prompt stop AI breaking what already worked.
+  head: '*Two lines* stop the breaks'
+  tag: THE FEAR · 3 OF 7
+  react: shocked
+  react_at: break
+  card:
+    type: code
+    file: chat
+    code: 'you: add dark mode
+
+      AI: done ✅
+
+      login: [[bad:broken]]'
+    stamp: BROKE
+- say: Beginner guides warn about the same loop. The AI adds a feature, something old stops working, and nobody runs the app in between.
+  head: The *add-and-break* loop
+  tag: RESEARCH
+  card:
+    type: flow
+    file: the loop
+    nodes:
+    - title: Add feature
+      sub: AI writes it
+    - title: No test
+      sub: nobody runs it
+      lock: false
+    - title: Old thing broke
+      sub: found later
+    note: Run the app after every change.
+- say: Line one, say what must not change. For example, keep login and the saved data exactly as they are.
+  head: Say what must *stay*
+  tag: THE FIX
+  react: cheer
+  react_at: stay
+  card:
+    type: code
+    file: prompt
+    code: 'Add dark mode.
+
+      [[good:Do not change]] login or saved data.'
+- say: Line two, ask for one change at a time, then test it before the next prompt.
+  head: One change, *one test*
+  tag: THE HABIT
+  card:
+    type: code
+    file: habit
+    code: '1 change → [[good:test]]
+
+      1 change → [[good:test]]'
+- say: In my notes app, a fix worked from recent apps but landed on the wrong screen from a cold start. Now I close the app fully and open it every way.
+  head: Test every *door*
+  tag: MY BUILD
+  card:
+    type: code
+    file: my notes app
+    code: 'from recent apps → [[good:right screen]]
+
+      cold start → [[bad:wrong screen]]'
+    stamp: CAUGHT
+- say: The bug report template is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 4 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - AI BROKE
+  - WHAT WORKED
+  - '*2 LINES*'
+  layout: face
+  pose: whyyy-godd
+  side: right
+  kicker: Build With AI · 3/7

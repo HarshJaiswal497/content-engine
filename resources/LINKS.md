@@ -20,6 +20,13 @@ Since 29 Nov the Reels say "free guide, link in my bio" (no comment word). The c
 | EDGE | First App with AI 5: Ten Edge-Case Questions | https://drive.google.com/file/d/1HPeS1hSaWYhkIfDiWvEeNw5aj1uHjNZc/view?usp=drivesdk | Fri 4 Dec 2026 |
 | LAUNCH | First App with AI 6: First-Week Launch Checklist | https://drive.google.com/file/d/1l00xCGBk3eMqgOER6G4tIJhEVaBMxqJI/view?usp=drivesdk | Sat 5 Dec 2026 |
 | ROADMAP | First App with AI 7: The Six-Step Roadmap | https://drive.google.com/file/d/1iRNoHbNtYshqQiQ8FhoE8QHsk6H2XSZS/view?usp=drivesdk | Sun 6 Dec 2026 |
+| (bio) | Build With AI 1: Key-Safety Checklist (reused) | https://drive.google.com/file/d/1uyLeRcDz1fjpYTz9I8ILSCpV2EHxTouw/view?usp=drivesdk | Mon 7 Dec 2026 |
+| (bio) | Build With AI 2: One-Page Idea Check (reused) | https://drive.google.com/file/d/13zAeLovBfNCnKvQ-lOXUzo-bAMaOa-6m/view?usp=drivesdk | Tue 8 Dec 2026 |
+| (bio) | Build With AI 3: Bug Report Template (reused) | https://drive.google.com/file/d/1Rz93zzUEKtch03eR3I4Huq_ZQr-T44Bs/view?usp=drivesdk | Wed 9 Dec 2026 |
+| (bio) | Build With AI 4: The Tools Behind My AI-Built Portfolio (reused) | https://drive.google.com/file/d/1LuuwSQ95Ns_QSR4p1mt_dnjgXiijenwl/view?usp=drivesdk | Thu 10 Dec 2026 |
+| (bio) | Build With AI 5: Phase Plan Template (reused) | https://drive.google.com/file/d/13VDgrD4Lsxv1Acdkj0v7-UtaT_EvfBi8/view?usp=drivesdk | Fri 11 Dec 2026 |
+| (bio) | Build With AI 6: My Portfolio-Building AI Workflow (reused) | https://drive.google.com/file/d/1dw6ekN_lsyfMqrMRTH6uDICT6pLi4J7z/view?usp=drivesdk | Sat 12 Dec 2026 |
+| (bio) | Build With AI 7: First-Week Launch Checklist (reused) | https://drive.google.com/file/d/1l00xCGBk3eMqgOER6G4tIJhEVaBMxqJI/view?usp=drivesdk | Sun 13 Dec 2026 |
 
 ## Reply to send
 

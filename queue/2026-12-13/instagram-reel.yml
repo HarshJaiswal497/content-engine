@@ -1,0 +1,93 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-13T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Your first ten users won''t come from launch day.
+
+
+  Founders keep saying the same thing: the first ten users come from direct effort, not from launch day. Start with people you already know, go where your audience already hangs out, and talk to every one of them. My gym app had 558 visitors in 30 days and almost no signups, and the first fix was a sign-in wall I only saw when I opened it like a stranger.
+
+
+  Build With AI, part 7 of 7. The first-week launch checklist is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Your first ten users won't come from launch day.
+  head: Launch day *won't* do it
+  tag: THE FEAR · 7 OF 7
+  react: shocked
+  react_at: launch
+  card:
+    type: code
+    file: launch day
+    code: posted everywhere → [[bad:0 users]]
+    stamp: SILENCE
+- say: Founders keep saying the same thing. The first ten users come from direct effort, not from a big launch.
+  head: Effort beats *a launch*
+  tag: RESEARCH
+  card:
+    type: code
+    file: founders say
+    code: 'first 10 users → [[good:direct effort]]
+
+      not → [[bad:launch day]]'
+- say: Step one, ask people you already know. Step two, go where your audience already hangs out. Step three, talk to every user.
+  head: Three steps to *ten*
+  tag: THE PLAN
+  react: cheer
+  react_at: three
+  card:
+    type: flow
+    file: first 10
+    nodes:
+    - title: People you know
+      sub: ask first
+    - title: Where they hang out
+      sub: join in
+    - title: Talk to each
+      sub: every user
+    note: Talk first. Promote later.
+- say: Then open your app like a stranger. A sign-in wall in front of everything can send people away.
+  head: Open it *like a stranger*
+  tag: THE CHECK
+  card:
+    type: code
+    file: stranger test
+    code: 'first screen → [[bad:sign-in wall]]
+
+      visitors leave'
+- say: My gym app had five hundred and fifty-eight visitors in thirty days and almost no signups. The first thing I found was a sign-in wall.
+  head: '*558* visitors, few signups'
+  tag: MY BUILD
+  card:
+    type: code
+    file: my gym app
+    code: '558 visitors / 30 days
+
+      [[bad:almost no signups]]
+
+      first find: [[bad:sign-in wall]]'
+    stamp: REAL
+- say: The first-week launch checklist is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for more beginner builds.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - FIRST
+  - 10 USERS
+  - '*NOT LAUNCH*'
+  layout: face
+  pose: thinking
+  side: right
+  kicker: Build With AI · 7/7

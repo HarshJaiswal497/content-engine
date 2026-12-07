@@ -1,0 +1,100 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-07T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Two clicks can show a stranger your AI app''s secret keys.
+
+
+  Researchers scanning apps made with AI builders keep finding passwords and API keys sitting in the page code every browser downloads. Anything in the page is public. Secrets belong on the server. Ask your AI to list every key a visitor could see and move it. I once saved a public key as a secret on my own portfolio and new slips never showed up, so I know how easy it is to mix them up.
+
+
+  Build With AI, part 1 of 7. The key-safety checklist is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Two clicks can show a stranger your AI app's secret keys.
+  head: Strangers can *read* your keys
+  tag: THE FEAR · 1 OF 7
+  react: shocked
+  react_at: secret
+  card:
+    type: code
+    file: view-source:yourapp.com
+    code: 'line 214: [[bad:"sk-live-51Hx9…"]]'
+    stamp: LEAKED
+    count:
+      to: 2
+      label: clicks to see it
+      at: 2.5
+- say: Security researchers scanning apps made with AI builders keep finding passwords and API keys sitting in the page code that every browser downloads.
+  head: Found in the *page code*
+  tag: RESEARCH
+  card:
+    type: code
+    file: app.js
+    code: 'password = [[bad:"marketing2025"]]
+
+      openai_key = [[bad:"sk-proj-…"]]'
+- say: Anything in the page is public. Secrets belong on the server, where visitors can't read them.
+  head: Secrets stay on the *server*
+  tag: THE RULE
+  react: cheer
+  react_at: server
+  card:
+    type: flow
+    file: how it should flow
+    nodes:
+    - title: Browser
+      sub: no secrets
+    - title: Server
+      sub: secrets here
+      lock: true
+    - title: Service
+      sub: the AI, payments
+    note: Environment variables. Never in the code you push.
+- say: 'Ask your AI this: list every key and password a visitor could see in the browser, and move each one to the server.'
+  head: Paste this *prompt*
+  tag: TRY IT
+  card:
+    type: code
+    file: prompt
+    code: 'List every [[good:key and password]] a visitor
+
+      could see in the browser.
+
+      Move each one to the [[good:server]].'
+- say: I mixed this up on my own portfolio. I saved a public key as a secret, and new visitor slips never showed up until I fixed it.
+  head: I got this *wrong* too
+  tag: MY BUILD
+  card:
+    type: code
+    file: my portfolio
+    code: 'public key saved as a secret
+
+      → [[bad:slips never appeared]]
+
+      fixed: public key in code, secrets out'
+    stamp: FIXED
+- say: The key-safety checklist is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 2 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - 2 CLICKS
+  - SHOW YOUR
+  - '*SECRET KEYS*'
+  layout: face
+  pose: shocked
+  side: right
+  kicker: Build With AI · 1/7

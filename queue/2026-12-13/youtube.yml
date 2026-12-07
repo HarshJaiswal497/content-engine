@@ -1,0 +1,20 @@
+platform: youtube
+format: short
+scheduled_at: '2026-12-13T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: No Users for Your Vibe Coded App? Get Your First 10
+  description: 'Your first ten users won''t come from launch day. What founders say actually works, three steps to ten users, and the sign-in wall I found when I opened my own gym app like a stranger. The first-week launch checklist is free, link in my bio.
+
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - first users
+  - vibe coding
+  - get users for my app
+  - build an app with ai
+  - beginner

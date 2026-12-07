@@ -1,0 +1,20 @@
+platform: youtube
+format: short
+scheduled_at: '2026-12-08T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: Build an App With AI? Write These 3 Things First
+  description: 'Three things in your first prompt decide if your AI app works. Why a too-broad idea breaks an AI build, the one-sentence scope that fixes it, and how I tested the riskiest part of my notes app first. The one-page idea check is free, link in my bio.
+
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - build an app with ai
+  - vibe coding
+  - no code
+  - first prompt
+  - beginner

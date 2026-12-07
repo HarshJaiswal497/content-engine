@@ -131,3 +131,12 @@ Every resource has a PDF in Google Drive and a row in `resources/LINKS.md` (word
 - **Format test:** try skit-style (a "pov" chat joke in the first card, then the lesson) and clear explainers with jokes, then settle on whichever works better. Week of 30 Nov: Wed (prompts) and Thu (bug) are skit-style; Mon and Fri are explainers; Tue, Sat and Sun are real stories with numbers. Each Saturday compare 3-second holds, shares and saves per format (`brand/research-digest.md`) and write the verdict in `notes/coverage.md`.
 - **Read `brand/research-digest.md` before drafting.**
 - **Hooks:** the 29 Nov YouTube research found stances and relatable skits get far more views than plain how-to; a stance still needs a number or the payload in the first sentence to pass the hook scorer. A "pov" joke about AI behaviour must read as a joke, never as a claim that it happened to Harsh unless his notes say so.
+
+## Audience-first rule for teaching Reels/Shorts (Harsh, 6 Dec 2026)
+Viewers do not know Harsh's apps, so a story about an app's own bug does not hold them (7-day YouTube numbers: app-specific Shorts 29-34% average viewed, generic idea-check 102%/48% stayed). Every teaching Reel/Short now follows this order:
+1. Hook = a fear or need a beginner already has (leaking keys, first prompt fails, AI breaks old things, cost, first users), first sentence carries a number or the payload.
+2. What guides and researchers say (sourced from the web this week; never invent a statistic).
+3. The fix as 1-3 plain steps or a prompt to paste.
+4. Last content beat "MY BUILD": one short, true example from Harsh's own build or something close to it, taken only from his notes (never invented, never claimed for a "pov" joke).
+5. Free-guide bio-link slide.
+Titles use search terms people type (vibe coding, build an app with AI, cost, no code). Clickbait is allowed only as honest curiosity: the hook must be paid off inside the video. Do not lead with app names, app screens or app-only terms.

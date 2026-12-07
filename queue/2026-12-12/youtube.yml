@@ -1,0 +1,20 @@
+platform: youtube
+format: short
+scheduled_at: '2026-12-12T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: How Much Does It Cost to Build an App With AI? 3 Costs
+  description: 'Your AI app is free to build, until you hit these three costs: plan limits, hosting, and the domain name. My portfolio runs on free plans so far. My portfolio-building workflow is free, link in my bio.
+
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - how much does it cost to build an app with ai
+  - vibe coding
+  - free ai app builder
+  - build an app with ai
+  - beginner

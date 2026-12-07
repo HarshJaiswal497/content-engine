@@ -1,0 +1,94 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-11T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Stuck on the same AI bug for two hours? Stop fixing it.
+
+
+  Instructors at a vibe coding workshop told students not to fall in love with their app, and to build another rather than fixate on a broken one. Write what it should do and what it does, start a fresh chat with only that, and rebuild just that part if it still fails. My first one-week plan for my notes app failed, so I scrapped it and the app got better.
+
+
+  Build With AI, part 5 of 7. The phase plan template is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Stuck on the same AI bug for two hours? Stop fixing it.
+  head: Same bug, *two hours*
+  tag: THE FEAR · 5 OF 7
+  react: shocked
+  react_at: Stop
+  card:
+    type: code
+    file: chat
+    code: 'fix 1 → [[bad:still broken]]
+
+      fix 2 → [[bad:still broken]]
+
+      fix 9 → [[bad:still broken]]'
+    stamp: LOOP
+- say: Instructors at a vibe coding workshop told students not to fall in love with their app, and to start again rather than fixate on a broken one.
+  head: Don't fall in *love* with it
+  tag: RESEARCH
+  card:
+    type: code
+    file: workshop advice
+    code: 'don''t fall in love with your app
+
+      restart > [[bad:endless patching]]'
+- say: First, write down two lines. What it should do, and what it does instead.
+  head: Write the *gap*
+  tag: STEP 1
+  card:
+    type: code
+    file: gap.txt
+    code: 'should: [[good:save the note]]
+
+      does: [[bad:shows blank]]'
+- say: Then start a fresh chat with only those two lines and the one broken part. If it still fails, rebuild just that part.
+  head: Fresh chat, *small part*
+  tag: STEP 2
+  react: cheer
+  react_at: fresh
+  card:
+    type: flow
+    file: reset
+    nodes:
+    - title: Two lines
+      sub: should vs does
+    - title: Fresh chat
+      sub: one broken part
+    - title: Rebuild
+      sub: only if needed
+    note: Less context, clearer answer.
+- say: My first one-week plan for my notes app failed, so I scrapped it, and the app got better.
+  head: I *scrapped* mine
+  tag: MY BUILD
+  card:
+    type: code
+    file: my notes app
+    code: 'week-long plan → [[bad:failed]]
+
+      scrapped it → [[good:better app]]'
+- say: The phase plan template is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 6 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - STUCK
+  - 2 HOURS?
+  - '*RESTART*'
+  layout: face
+  pose: sad-pout
+  side: right
+  kicker: Build With AI · 5/7

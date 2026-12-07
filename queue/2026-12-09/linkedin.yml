@@ -1,0 +1,23 @@
+platform: linkedin
+format: text
+scheduled_at: '2026-12-09T09:15:00+05:30'
+app: slipnote
+pillar: lessons
+text: 'My AI couldn''t build my app. Not because of the code: it couldn''t download the build tool.
+
+
+  Slipnote''s first real build failed after 22 seconds with a network error while fetching Gradle. The cause: the AI''s command sandbox blocks Java from reaching the network. Asking it to retry outside the sandbox was refused, which is the sandbox doing its job.
+
+
+  The fix was boring. I ran the build in a tab of my own terminal, where the network works. From then on, every build, run and git push went there. It became a written rule for the project, so nobody has to rediscover it.
+
+
+  If you build with an AI agent, learn where its walls are. Some failures aren''t bugs in your code. They''re the edge of the tool. Write the workaround down once.
+
+
+  Slipnote is in development. Waitlist:
+
+  https://harshjaiswal497.github.io/content-engine/slipnote/
+
+
+  #buildinpublic #aicoding #flutter'

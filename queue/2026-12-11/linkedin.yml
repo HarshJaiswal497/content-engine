@@ -1,0 +1,30 @@
+platform: linkedin
+format: text
+scheduled_at: '2026-12-11T09:15:00+05:30'
+app: slipnote
+pillar: lessons
+text: 'In one week of building Slipnote I wrote down 15 decisions. Each one with the reason.
+
+
+  Not a diary. A plain file of choices, kept next to the code, including the ones I later changed.
+
+
+  Two examples:
+
+  Each person picks their own theme per circle. If one person''s choice changed it for everyone, only one person would ever need to pick.
+
+  The "thinking of you" line now lasts 3 hours instead of 12, because a poke stayed on the home screen long after the moment had passed.
+
+
+  Why bother? When I build with AI, a new session doesn''t remember last week. Without the reason written down, a good decision looks like an accident, and it gets "fixed" back. With it, the next change starts from why, not from a guess.
+
+
+  I''m open to software developer, backend and AI-native engineering roles. If your team ships like this, I''d love to talk.
+
+
+  Slipnote is in development. Waitlist:
+
+  https://harshjaiswal497.github.io/content-engine/slipnote/
+
+
+  #buildinpublic #aicoding #productdesign'
