@@ -1,0 +1,91 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-20T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Don''t ship a vibe coded app until you have these 3 habits.
+
+
+  Andrej Karpathy, who named vibe coding in February 2025, said it''s not too bad for throwaway weekend projects. A real app needs you to know what''s inside it: ask the AI to explain every change in three plain lines, write each decision down with the reason, and keep a list of what you don''t understand yet. In one week of building my notes app I wrote down 15 decisions, each with its reason.
+
+
+  Vibe Coding Fears, part 7 of 7. The spec and rules template is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Don't ship a vibe coded app until you have these three habits.
+  head: '*3 habits* for a real app'
+  tag: THE FEAR · 7 OF 7
+  react: thinking
+  react_at: real
+  card:
+    type: code
+    file: your app
+    code: 'works today: [[good:yes]]
+
+      you know why: [[bad:not really]]'
+    stamp: TOY?
+- say: Andrej Karpathy, who named vibe coding in February twenty twenty-five, said it's not too bad for throwaway weekend projects. A real app is not throwaway,
+  head: Made for *weekends*
+  tag: RESEARCH
+  card:
+    type: code
+    file: the original post
+    code: '"[[good:not too bad for throwaway]]
+
+      [[good:weekend projects]]"'
+- say: 'so habit one: after every change, ask the AI to explain it in three plain lines.'
+  head: Explain it in *3 lines*
+  tag: HABIT 1
+  react: cheer
+  react_at: explain
+  card:
+    type: code
+    file: prompt
+    code: 'Explain what you just changed
+
+      in [[good:3 plain lines]],
+
+      and what could break.'
+- say: Habit two, write each decision down with the reason. Habit three, keep a list of what you don't understand yet, and ask about one a day.
+  head: Decisions and *doubts*
+  tag: HABITS 2 + 3
+  card:
+    type: code
+    file: decisions.md
+    code: 'decision: [[good:what you chose]]
+
+      why: [[good:one line]]
+
+      still confused by: [[bad:ask tomorrow]]'
+- say: In one week of building my notes app, I wrote down fifteen decisions, each with its reason, including the ones I changed later.
+  head: '*15* decisions, one week'
+  tag: MY BUILD
+  card:
+    type: code
+    file: my notes app
+    code: 'one week: [[good:15 decisions]]
+
+      each with: [[good:the reason]]'
+- say: The spec and rules template is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for next week's series.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - VIBE CODING
+  - IS FOR
+  - '*WEEKENDS?*'
+  layout: face
+  pose: dissapointed
+  side: right
+  kicker: Vibe Coding Fears · 7/7

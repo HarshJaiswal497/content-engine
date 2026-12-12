@@ -1,0 +1,44 @@
+platform: linkedin
+format: carousel
+scheduled_at: '2026-12-15T09:15:00+05:30'
+app: setalytix
+pillar: engineering-deep-dive
+text: 'The order you ship a fix in can break your app on its own.
+
+
+  In Setalytix, fixing a split bug needed a new field in the database that marks which split is active. The new app code reads that field. If the code had gone live first, the Splits and Today screens would have asked for something that did not exist yet, and broken.
+
+
+  So the database change ran first, and the code went out after it. Reported at 13:53, fixed, previewed, deployed and confirmed by about 14:12.
+
+
+  When the database and the app change together, write the order down before you ship. Database first, app second.
+
+
+  https://app.setalytix.in
+
+
+  #buildinpublic #webdev #database'
+slides:
+- type: cover
+  kicker: Ship order
+  title: Database *first*, app second
+- type: point
+  number: 1
+  title: The fix needed a *new field*
+  body: One flag in the database marking which split is active.
+- type: point
+  number: 2
+  title: The new code *reads* it
+  body: Ship the code first and Splits and Today break.
+- type: point
+  number: 3
+  title: So the database *went first*
+  body: Then the code. Reported 13:53, confirmed by about 14:12.
+- type: point
+  number: 4
+  title: Write the *order* down
+  body: Before you ship anything that changes both.
+- type: cta
+  title: Try it *free*
+  body: app.setalytix.in

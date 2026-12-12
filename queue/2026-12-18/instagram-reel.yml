@@ -1,0 +1,98 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-18T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Developers using AI were 19% slower, and still believed they were 20% faster.
+
+
+  That''s METR''s 2025 study: 16 experienced developers, 246 real tasks in projects they knew well. The time went to prompting, waiting and checking. The fix: write one line saying what done looks like before you prompt, keep each task small, and if two prompts fail, stop and rethink. I shipped my gym app''s cardio as two small pushes, 30 minutes apart, each tested on my phone.
+
+
+  Vibe Coding Fears, part 5 of 7. The phase plan template is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Developers using AI were nineteen percent slower, and still believed they were twenty percent faster.
+  head: '*19%* slower, felt faster'
+  tag: THE FEAR · 5 OF 7
+  react: shocked
+  react_at: slower
+  card:
+    type: code
+    file: the study
+    code: 'expected: [[good:24% faster]]
+
+      felt: [[good:20% faster]]
+
+      real: [[bad:19% slower]]'
+    stamp: REALITY
+- say: That's METR's twenty twenty-five study, sixteen experienced developers on real tasks in projects they knew well. The time went to prompting, waiting and checking,
+  head: Where the *time* went
+  tag: RESEARCH
+  card:
+    type: flow
+    file: time lost to
+    nodes:
+    - title: Prompting
+      sub: and re-prompting
+    - title: Waiting
+      sub: for the AI
+    - title: Checking
+      sub: its work
+    note: Early 2025 tools. Your mileage will vary.
+- say: so before you prompt, write one line saying what done looks like.
+  head: Write *done* first
+  tag: THE FIX
+  react: cheer
+  react_at: done
+  card:
+    type: code
+    file: done.txt
+    code: 'done = [[good:tap Save, see "Saved",]]
+
+      [[good:still there after a refresh]]'
+- say: Keep each task small, and if two prompts fail, stop and rethink instead of asking a third time.
+  head: Two fails, *rethink*
+  tag: THE RULE
+  react: thinking
+  react_at: rethink
+  card:
+    type: code
+    file: rule
+    code: 'small task → [[good:run it]]
+
+      2 failed prompts → [[bad:stop]], rethink'
+- say: I shipped my gym app's cardio as two small pushes, thirty minutes apart, each small enough to test on my phone before bed.
+  head: Two *small* pushes
+  tag: MY BUILD
+  card:
+    type: code
+    file: my gym app
+    code: 'push 1: [[good:cardio]]
+
+      push 2: [[good:30 min later]]
+
+      each: tested on my phone'
+- say: The phase plan template is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 6 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - AI MADE
+  - THEM *19%*
+  - SLOWER
+  layout: face
+  pose: surprised
+  side: right
+  kicker: Vibe Coding Fears · 5/7

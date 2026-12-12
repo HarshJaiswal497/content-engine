@@ -1,0 +1,21 @@
+platform: youtube
+format: short
+scheduled_at: '2026-12-18T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: Does AI Make You Code Slower? The 19% Study
+  description: 'Developers using AI were 19% slower and felt 20% faster. Three habits that keep AI actually saving you time. The phase plan template is free, link in my bio.
+
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - vibe coding
+  - ai coding productivity
+  - metr study
+  - build an app with ai
+  - ai coding
+  - beginner

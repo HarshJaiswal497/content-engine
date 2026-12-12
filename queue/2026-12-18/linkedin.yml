@@ -1,0 +1,27 @@
+platform: linkedin
+format: text
+scheduled_at: '2026-12-18T09:15:00+05:30'
+app: setalytix
+pillar: build-in-public
+text: 'I deleted five designs from my gym app''s design file. None of them were ever going to ship.
+
+
+  Setalytix''s design canvas still held five styles I had already rejected. The week guest mode shipped, I cleaned it up: the five rejected styles went, and the 16 latest real screens went up, from Welcome to the Guide, with the final look beside them.
+
+
+  Now the canvas shows what is actually in the app. Whoever designs the next screen, me or the AI, starts from what is real, not from a style I already said no to.
+
+
+  The same week, the automated tests went from 220 to 240.
+
+
+  Keep the design file as honest as the code.
+
+
+  I''m open to software developer, backend and AI-native engineering roles. If your team ships like this, I''d love to talk.
+
+
+  https://app.setalytix.in
+
+
+  #buildinpublic #productdesign #webdev'

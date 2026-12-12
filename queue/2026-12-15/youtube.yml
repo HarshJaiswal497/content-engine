@@ -1,0 +1,21 @@
+platform: youtube
+format: short
+scheduled_at: '2026-12-15T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: Can AI Delete Your App? 2 Save Points for Vibe Coding
+  description: 'An AI agent deleted a company''s database during a code freeze. Two save points that protect your app. The save-points checklist is free, link in my bio.
+
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - vibe coding
+  - ai deleted database
+  - git for beginners
+  - backup
+  - build an app with ai
+  - ai coding agent

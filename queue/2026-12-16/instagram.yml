@@ -1,0 +1,32 @@
+platform: instagram
+format: carousel
+scheduled_at: '2026-12-16T19:30:00+05:30'
+app: setalytix
+pillar: feature-spotlight
+text: 'Volume per day didn''t really show if I was getting stronger. So Setalytix''s Progress got a chart that compares the same workout, session by session, plus an estimated 1RM chart for each exercise. Free at app.setalytix.in (link in bio).
+
+
+  #setalytix #progressiveoverload #gymapp #workouttracker #strengthtraining #fitnessapp #buildinpublic'
+slides:
+- type: cover
+  kicker: Setalytix
+  title: Am I *actually* stronger?
+- type: point
+  number: 1
+  title: Volume per day *wasn't enough*
+  body: It didn't really show progressive overload.
+- type: point
+  number: 2
+  title: Same workout, *session by session*
+  body: This Push day next to your last Push day.
+- type: point
+  number: 3
+  title: Estimated 1RM *per exercise*
+  body: One line for each lift.
+- type: point
+  number: 4
+  title: Body weight and *history* too
+  body: Charts, History and Cardio in one tab.
+- type: cta
+  title: Try it *free*
+  body: app.setalytix.in

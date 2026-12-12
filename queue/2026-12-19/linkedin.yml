@@ -1,0 +1,45 @@
+platform: linkedin
+format: carousel
+scheduled_at: '2026-12-19T09:15:00+05:30'
+app: slipnote
+pillar: lessons
+text: 'Three Slipnote fixes that came from living with the app, not from a bug report.
+
+
+  1. A poke that outstayed the moment. "Thinking of you" stayed on the home screen for 12 hours, long after the moment had passed. Now it lasts 3.
+
+
+  2. Tidying took the doodles. "Tidy up" on a photobook page also removed the page''s doodles. Now it leaves them alone.
+
+
+  3. A widget shape that no longer existed. After a friend shrank or removed a widget, the composer kept suggesting the old shape until the app was next opened. Android already reports when a widget is resized or removed, so the app now records it right then.
+
+
+  The lesson from the third one: use what the phone already tells you, instead of waiting to find out later.
+
+
+  Slipnote is in development. Waitlist:
+
+  https://harshjaiswal497.github.io/content-engine/slipnote/
+
+
+  #buildinpublic #android #productdesign'
+slides:
+- type: cover
+  kicker: Living with it
+  title: '*3 fixes* from using it'
+- type: point
+  number: 1
+  title: A poke that *outstayed*
+  body: '"Thinking of you" went from 12 hours to 3.'
+- type: point
+  number: 2
+  title: Tidying took the *doodles*
+  body: '"Tidy up" now leaves a page''s doodles alone.'
+- type: point
+  number: 3
+  title: A shape that *no longer existed*
+  body: Android reports resized and removed widgets. Now the app listens.
+- type: cta
+  title: Follow the *build*
+  body: Slipnote is in development.

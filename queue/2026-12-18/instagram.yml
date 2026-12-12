@@ -1,0 +1,32 @@
+platform: instagram
+format: carousel
+scheduled_at: '2026-12-18T19:30:00+05:30'
+app: slipnote
+pillar: feature-spotlight
+text: 'A week, a month or a year of a circle becomes one scrolling scrapbook story, and the notes draw themselves in as you scroll. It picks about 12 of the best notes for a week or a month, and about 30 for a year. Slipnote is in development, waitlist link in bio.
+
+
+  #slipnote #memorylane #scrapbook #friendship #handwritten #homescreenwidget #buildinpublic'
+slides:
+- type: cover
+  kicker: Slipnote
+  title: Memory *lane*
+- type: point
+  number: 1
+  title: One scrolling *story*
+  body: A week, a month or a year of a circle.
+- type: point
+  number: 2
+  title: Notes *draw themselves* in
+  body: As you scroll, each note is drawn again.
+- type: point
+  number: 3
+  title: Only the *best* notes
+  body: About 12 for a week or a month, about 30 for a year.
+- type: point
+  number: 4
+  title: Made for *looking back*
+  body: A calm scroll through your people.
+- type: cta
+  title: Join the *waitlist*
+  body: Link in bio

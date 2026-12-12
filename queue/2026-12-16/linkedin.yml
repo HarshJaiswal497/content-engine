@@ -1,0 +1,26 @@
+platform: linkedin
+format: text
+scheduled_at: '2026-12-16T09:15:00+05:30'
+app: slipnote
+pillar: lessons
+text: 'Right after a restart, my phone missed the first Slipnote note. The second note brought both.
+
+
+  Slipnote puts a friend''s handwritten note on your Android home-screen widget, even with the app closed. In one test I rebooted the phone and sent one note. A full 60 seconds later, nothing. Then a second note came in, and both arrived together.
+
+
+  My code wasn''t broken. The phone''s push connection just wasn''t back yet after the reboot, and that''s not something an app can fix from the inside.
+
+
+  So I didn''t chase it. I planned for it: a catch-up job runs every hour and looks for anything missed. After a restart a note can be late. It won''t stay lost.
+
+
+  Some failures you can fix. For the rest, decide how the app catches up.
+
+
+  Slipnote is in development. Waitlist:
+
+  https://harshjaiswal497.github.io/content-engine/slipnote/
+
+
+  #buildinpublic #android #flutter'

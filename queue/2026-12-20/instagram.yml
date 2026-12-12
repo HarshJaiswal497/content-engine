@@ -1,0 +1,32 @@
+platform: instagram
+format: carousel
+scheduled_at: '2026-12-20T19:30:00+05:30'
+app: setalytix
+pillar: build-in-public
+text: 'Friends kept asking where their entries went. If people are confused, that''s on the app. So Setalytix got a "How Setalytix works" guide inside the app, and a History tab right after. The guide is public, no sign-up: app.setalytix.in/#/guide (link in bio).
+
+
+  #setalytix #gymapp #workouttracker #buildinpublic #ux #webapp #fitnessapp'
+slides:
+- type: cover
+  kicker: Setalytix build log
+  title: Where did *my entries* go?
+- type: point
+  number: 1
+  title: Real *feedback*
+  body: Friends asked where their logged sets went.
+- type: point
+  number: 2
+  title: A guide *inside* the app
+  body: How Setalytix works, in plain words.
+- type: point
+  number: 3
+  title: A *History* tab
+  body: Added the same day, right after the guide.
+- type: point
+  number: 4
+  title: Confused users are *my* bug
+  body: If people are confused, that's on the product.
+- type: cta
+  title: Read the *guide*
+  body: app.setalytix.in/#/guide

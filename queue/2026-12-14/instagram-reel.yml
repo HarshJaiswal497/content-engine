@@ -1,0 +1,97 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-14T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Don''t let AI design your app until you fix these 3 defaults: the same font, a purple gradient, a plain white page.
+
+
+  Anthropic, the company behind Claude, wrote that without guidance its model almost always lands on these, because safe choices dominate what it learned from. The fix: name one real object as the style, ask for a font that isn''t the default, one strong colour and one accent. My own first themes only swapped colours and looked ugly, so each became one real thing, starting with a fridge door.
+
+
+  Vibe Coding Fears, part 1 of 7. The not-AI-looking design guide is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Don't let AI design your app until you fix these three defaults. The same font, a purple gradient, and a plain white page.
+  head: Three *defaults*, one AI look
+  tag: THE FEAR · 1 OF 7
+  react: shocked
+  react_at: defaults
+  card:
+    type: code
+    file: your-app.css
+    code: 'font: [[bad:Inter]]
+
+      background: [[bad:purple gradient]]
+
+      page: [[bad:plain white]]'
+    stamp: AI LOOK
+- say: Anthropic, the company behind Claude, wrote that without guidance its model almost always picks these, because safe choices fill what it learned from.
+  head: Safe choices *win*
+  tag: RESEARCH
+  card:
+    type: code
+    file: why
+    code: 'safe in the training data
+
+      → [[bad:safe in your app]]'
+- say: So give it one real thing to copy, like a notebook, a record sleeve or a fridge door, and name it in your prompt,
+  head: Pick a *real thing*
+  tag: THE FIX
+  react: cheer
+  react_at: real
+  card:
+    type: flow
+    file: style from
+    nodes:
+    - title: Notebook
+      sub: paper, ink
+    - title: Record sleeve
+      sub: bold, warm
+    - title: Fridge door
+      sub: magnets
+    note: One object. Not a colour list.
+- say: then ask for one font that isn't the default, one strong colour and one accent. Paste this.
+  head: Paste this *prompt*
+  tag: TRY IT
+  card:
+    type: code
+    file: prompt
+    code: 'Design it like [[good:a fridge door with magnets]].
+
+      One font that is [[good:not Inter]].
+
+      One strong colour, [[good:one accent]].'
+- say: My first themes for my notes app only swapped colours, and I called them quite ugly. So each theme became one real thing, starting with a fridge door.
+  head: Mine looked *ugly* too
+  tag: MY BUILD
+  card:
+    type: code
+    file: my notes app
+    code: 'v1: colour swap → [[bad:quite ugly]]
+
+      v2: [[good:a real fridge door]]'
+    stamp: FIXED
+- say: The not-AI-looking design guide is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 2 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - 3 DEFAULTS
+  - MAKE IT LOOK
+  - '*AI-MADE*'
+  layout: face
+  pose: thinking
+  side: right
+  kicker: Vibe Coding Fears · 1/7

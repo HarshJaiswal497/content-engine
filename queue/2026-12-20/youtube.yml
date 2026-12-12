@@ -1,0 +1,21 @@
+platform: youtube
+format: short
+scheduled_at: '2026-12-20T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: Vibe Coding a Real App? 3 Habits Beyond the Weekend
+  description: 'The man who named vibe coding said it''s fine for throwaway weekend projects. Three habits for a real app. The spec and rules template is free, link in my bio.
+
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - vibe coding
+  - build an app with ai
+  - no code
+  - ai coding
+  - karpathy
+  - beginner

@@ -1,0 +1,32 @@
+platform: instagram
+format: carousel
+scheduled_at: '2026-12-14T19:30:00+05:30'
+app: slipnote
+pillar: feature-spotlight
+text: 'Snap a photo or pick one from your gallery. Draw on it. Pen, marker, highlighter, pencil: 4 tools, plus a stabiliser that keeps handwriting neat. Hit send and it lands on their Android home-screen widget, small, medium or large, and they can doodle back. The eraser? It only lifts your ink. Never the photo underneath. Slipnote''s still in development, waitlist link in bio.
+
+
+  #slipnote #homescreenwidget #doodle #photonote #handwritten #android #buildinpublic'
+slides:
+- type: cover
+  kicker: Slipnote
+  title: Draw on *a photo*
+- type: point
+  number: 1
+  title: Camera *or* gallery
+  body: Start from any photo.
+- type: point
+  number: 2
+  title: Draw *on top*
+  body: Pen, marker, highlighter or pencil. A stabiliser keeps handwriting neat.
+- type: point
+  number: 3
+  title: The eraser *never* eats the photo
+  body: It takes off your ink only.
+- type: point
+  number: 4
+  title: It lands on *their* screen
+  body: On their home-screen widget. They can doodle back.
+- type: cta
+  title: Join the *waitlist*
+  body: Link in bio
