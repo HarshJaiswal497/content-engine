@@ -1,0 +1,21 @@
+platform: youtube
+format: short
+scheduled_at: '2026-12-19T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: Testing Your First App? Why 5 Testers Are Enough
+  description: 'Five testers find about 85% of usability problems, if you watch and don''t help. How to run your first test. The first-week launch checklist is free, link in my bio.
+
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - vibe coding
+  - app testing
+  - usability testing
+  - first app
+  - build an app with ai
+  - beginner

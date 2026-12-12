@@ -1,0 +1,93 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-16T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'AI coding tools made up more than 200,000 package names that don''t exist.
+
+
+  A 2025 security study checked 576,000 AI code samples. The risk: anyone can publish a real package under a made-up name, with bad code inside. Before you install what your AI suggests, find it on the official package site and check it has real downloads and recent updates, or ask the AI to link the official page for each one. On my notes app the plugins were newer than the AI knew, so it read their real source first.
+
+
+  Vibe Coding Fears, part 3 of 7. The check-before-install list is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: AI coding tools made up more than two hundred thousand package names that don't exist.
+  head: '*200,000+* fake packages'
+  tag: THE FEAR · 3 OF 7
+  react: shocked
+  react_at: exist
+  card:
+    type: code
+    file: terminal
+    code: 'npm install [[bad:react-easy-auth-pro]]
+
+      → [[bad:does this even exist?]]'
+    stamp: MADE UP
+- say: A twenty twenty-five security study checked over half a million AI code samples. The danger is that anyone can publish a real package under a made-up name, with bad code inside,
+  head: Fake name, *real risk*
+  tag: RESEARCH
+  card:
+    type: code
+    file: study · 2025
+    code: 'code samples: [[good:576,000]]
+
+      made-up package names: [[bad:200,000+]]'
+- say: so before you install anything your AI suggests, find it on the official package site, and check it has real downloads and recent updates.
+  head: Check *before* install
+  tag: THE FIX
+  react: thinking
+  react_at: official
+  card:
+    type: code
+    file: checklist
+    code: 'on the official site? [[good:yes]]
+
+      real downloads? [[good:yes]]
+
+      updated recently? [[good:yes]]'
+- say: Or paste this, and open every link yourself.
+  head: Paste this *prompt*
+  tag: TRY IT
+  react: cheer
+  react_at: paste
+  card:
+    type: code
+    file: prompt
+    code: 'For every package you added,
+
+      give me its [[good:official page link]]
+
+      and why we need it.'
+- say: On my notes app, the plugins were newer than the AI knew, so I had it read their real source before writing any code.
+  head: Read the *real source*
+  tag: MY BUILD
+  card:
+    type: code
+    file: my notes app
+    code: 'plugins: [[bad:newer than the AI]]
+
+      fix: [[good:read the real source first]]'
+- say: The check-before-install list is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 4 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - 200,000+
+  - FAKE
+  - '*PACKAGES*'
+  layout: face
+  pose: surprised
+  side: right
+  kicker: Vibe Coding Fears · 3/7

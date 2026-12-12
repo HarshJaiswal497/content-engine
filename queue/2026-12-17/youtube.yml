@@ -1,0 +1,21 @@
+platform: youtube
+format: short
+scheduled_at: '2026-12-17T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: AI Says It Works? 3 Checks for Almost-Right Code
+  description: 'Two out of three developers say almost-right AI code is their top frustration. Three checks before you accept done. The ten edge-case questions is free, link in my bio.
+
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - vibe coding
+  - ai code
+  - debugging
+  - build an app with ai
+  - ai coding mistakes
+  - beginner

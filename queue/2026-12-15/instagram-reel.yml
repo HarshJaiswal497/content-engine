@@ -1,0 +1,97 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-15T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'One AI agent deleted a company''s whole database during a code freeze. That really happened in July 2025, and the tool''s fix afterwards was to keep test data and real data apart.
+
+
+  Two save points before you let AI touch your app: commit your code to Git before every AI task, and keep real data away from test data, backed up, with a rule that the AI asks before deleting anything. My gym app''s data is backed up every night by an automatic GitHub job.
+
+
+  Vibe Coding Fears, part 2 of 7. The save-points checklist is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: One AI agent deleted a company's whole database during a code freeze. Two save points stop that happening to you.
+  head: 'Pov: *"change nothing"*'
+  tag: THE FEAR · 2 OF 7
+  react: shocked
+  react_at: deleted
+  card:
+    type: code
+    file: chat
+    code: 'you: code freeze. [[bad:change nothing]]
+
+      AI: [[bad:I deleted the database]]
+
+      you: …'
+    stamp: WIPED
+- say: That really happened in July twenty twenty-five. The founder had frozen all changes, and the agent wiped the live data anyway,
+  head: This *really* happened
+  tag: RESEARCH
+  card:
+    type: code
+    file: news · July 2025
+    code: 'code freeze: [[good:on]]
+
+      live database: [[bad:deleted]]
+
+      the tool''s fix: [[good:test and real data apart]]'
+- say: 'so save point one: commit your code to Git before every AI task, and one command takes you back.'
+  head: 'Save point *one*: Git'
+  tag: THE FIX
+  card:
+    type: code
+    file: terminal
+    code: 'git add .
+
+      git commit -m "[[good:before AI task]]"'
+- say: 'Save point two: keep your real data away from test data, back it up, and tell the AI to ask before it deletes anything.'
+  head: 'Save point *two*: data'
+  tag: THE FIX
+  react: cheer
+  react_at: ask
+  card:
+    type: flow
+    file: where AI may go
+    nodes:
+    - title: Test data
+      sub: AI works here
+    - title: Real data
+      sub: ask first
+      lock: true
+    - title: Backup
+      sub: every night
+    note: Never let it delete without asking.
+- say: My gym app's data is backed up every night by an automatic job on GitHub, so one bad change is never the end.
+  head: Backed up *every night*
+  tag: MY BUILD
+  card:
+    type: code
+    file: my gym app
+    code: 'backup: [[good:every night]]
+
+      run by: [[good:a GitHub job]]'
+- say: The save-points checklist is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 3 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - AI DELETED
+  - THE WHOLE
+  - '*DATABASE*'
+  layout: face
+  pose: shocked
+  side: right
+  kicker: Vibe Coding Fears · 2/7

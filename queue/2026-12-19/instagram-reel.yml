@@ -1,0 +1,98 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-19T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Five testers find about 85% of your app''s problems, if you watch them and don''t help.
+
+
+  That''s the Nielsen Norman Group''s rule for usability tests: five people show most problems, and three small rounds beat one big one. Send your app to five people, start from their phone with nothing installed, then watch and write down every place they stop. My notes app''s invite link didn''t work for a friend because the app wasn''t on their phone yet, so the link opened the browser.
+
+
+  Vibe Coding Fears, part 6 of 7. The first-week launch checklist is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Five testers find about eighty-five percent of your app's problems, if you watch them and don't help.
+  head: 'Pov: *"it just opens a website?"*'
+  tag: THE FEAR · 6 OF 7
+  react: shocked
+  react_at: problems
+  card:
+    type: code
+    file: chat
+    code: 'you: try my app! [[good:link →]]
+
+      friend: [[bad:it just opens a website?]]'
+    stamp: STUCK
+- say: That's the Nielsen Norman Group's rule for usability tests. Five people show most problems, and three small rounds beat one big one,
+  head: Five people, *most* problems
+  tag: RESEARCH
+  card:
+    type: code
+    file: usability research
+    code: '5 testers → [[good:about 85% of problems]]
+
+      3 small rounds > [[bad:1 big round]]'
+- say: so send it to five people, and start from their phone, not yours, with nothing installed.
+  head: Their phone, *fresh start*
+  tag: THE FIX
+  react: cheer
+  react_at: five
+  card:
+    type: flow
+    file: test like a stranger
+    nodes:
+    - title: Five people
+      sub: not just one
+    - title: Their phone
+      sub: not yours
+    - title: Nothing installed
+      sub: fresh start
+    note: Watch. Don't explain.
+- say: Then watch them try it. Don't explain anything, just write down every place they stop.
+  head: Watch, *don't help*
+  tag: THE STEP
+  react: thinking
+  react_at: stop
+  card:
+    type: code
+    file: notes.txt
+    code: 'stopped at: [[bad:the invite link]]
+
+      stopped at: [[bad:sign in]]
+
+      I said: [[good:nothing]]'
+- say: My notes app's invite link didn't work for a friend. The app wasn't on their phone yet, so the link just opened the browser.
+  head: My *invite* broke
+  tag: MY BUILD
+  card:
+    type: code
+    file: my notes app
+    code: 'friend taps invite → [[bad:browser]]
+
+      why: [[bad:app not installed yet]]
+
+      fix: [[good:install first, then join]]'
+- say: The first-week launch checklist is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 7 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - 5 TESTERS
+  - FIND *85%*
+  - OF BUGS
+  layout: face
+  pose: phone
+  side: right
+  kicker: Vibe Coding Fears · 6/7

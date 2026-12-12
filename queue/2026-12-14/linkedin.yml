@@ -1,0 +1,26 @@
+platform: linkedin
+format: text
+scheduled_at: '2026-12-14T09:15:00+05:30'
+app: slipnote
+pillar: engineering-deep-dive
+text: 'My terminal froze on the first day of testing, and the command my AI had run was the reason.
+
+
+  Building Slipnote, the first database-rules tests ran against a local test emulator. One command was meant to start it, run the tests and finish. Instead it hung. I asked the AI to look at my terminal and tell me why it was stuck.
+
+
+  The cause: on Windows, that command leaves the Java emulator running in the background, still holding its port. So the next run could not start cleanly either.
+
+
+  The fix was not a cleverer command. It was a small script that starts the emulator, runs the tests with Node''s built-in test runner, and stops it again. One npm test, every time.
+
+
+  Two things I took from it. When a tool hangs, ask what it left running, not only what it printed. And when a step has a fiddly start and stop, wrap it in one script, so nobody, me or the AI, has to remember it.
+
+
+  Slipnote is in development. Waitlist:
+
+  https://harshjaiswal497.github.io/content-engine/slipnote/
+
+
+  #buildinpublic #testing #windows'

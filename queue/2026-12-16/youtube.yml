@@ -1,0 +1,21 @@
+platform: youtube
+format: short
+scheduled_at: '2026-12-16T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: 'Vibe Coding: Is That Package Real? Check Before Install'
+  description: 'AI coding tools made up more than 200,000 package names in one study. How to check before you install. The check-before-install list is free, link in my bio.
+
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - vibe coding
+  - ai hallucination
+  - npm package
+  - build an app with ai
+  - ai coding
+  - beginner

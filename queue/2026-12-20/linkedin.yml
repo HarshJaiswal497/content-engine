@@ -1,0 +1,26 @@
+platform: linkedin
+format: image
+scheduled_at: '2026-12-20T09:15:00+05:30'
+app: slipnote
+pillar: product-calls
+text: 'Before Slipnote has a single user, it already has two ways to tell me something is wrong.
+
+
+  Send feedback, in Settings: pick what kind it is, write up to 1000 characters, and leave an email only if you want a reply.
+
+
+  Anonymous crash reports, with a switch in Settings to turn them off. They stay off in my own debug builds, so my testing does not bury the real ones.
+
+
+  Friends who tested my gym app found bugs I never would have. I would rather hear about a problem from a report than not hear about it at all.
+
+
+  Slipnote is in development. Waitlist:
+
+  https://harshjaiswal497.github.io/content-engine/slipnote/
+
+
+  #buildinpublic #android #productdesign'
+slides:
+- type: big
+  title: Two ways to say *it's broken*

@@ -1,0 +1,100 @@
+platform: instagram
+format: reel
+scheduled_at: '2026-12-17T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Two out of three developers say AI''s worst habit is code that''s almost right.
+
+
+  In Stack Overflow''s 2025 survey, 66% named almost-right AI answers their top frustration and 45% said debugging AI code takes longer. So never accept "done": ask the AI how you can check it in three steps, then run it, look at the real screen and try one weird case. In my notes app the code asked for bold handwriting, but the font would have drawn it thin. Caught before it shipped.
+
+
+  Vibe Coding Fears, part 4 of 7. The ten edge-case questions is free, link in my bio. Comment if it helped, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Two out of three developers say AI's worst habit is code that's almost right.
+  head: 'Pov: *"works perfectly"*'
+  tag: THE FEAR · 4 OF 7
+  react: thinking
+  react_at: almost
+  card:
+    type: code
+    file: chat
+    code: 'AI: [[good:Done! Works perfectly ✅]]
+
+      your app: [[bad:almost]]'
+    stamp: ALMOST
+- say: In Stack Overflow's twenty twenty-five survey, sixty-six percent named almost-right answers their top frustration, and forty-five percent said fixing AI code takes longer,
+  head: '*66%* are fed up'
+  tag: RESEARCH
+  card:
+    type: gauge
+    file: Stack Overflow survey 2025
+    items:
+    - label: almost right, top frustration
+      value: 66
+    - label: debugging AI code takes longer
+      value: 45
+    note: Developers, not beginners. It hits beginners harder.
+- say: so never accept done. Ask the AI how you can check it yourself, in three steps,
+  head: Ask *how to check*
+  tag: THE FIX
+  react: cheer
+  react_at: check
+  card:
+    type: code
+    file: prompt
+    code: 'Before I accept this:
+
+      [[good:how do I check it works]]
+
+      in 3 steps?'
+- say: then run it, look at the real screen, and try one weird case, like empty, very long or offline.
+  head: Run it, *look*, break it
+  tag: THE STEPS
+  card:
+    type: flow
+    file: before you say done
+    nodes:
+    - title: Run it
+      sub: not just read it
+    - title: Look
+      sub: the real screen
+    - title: One weird case
+      sub: empty, long, offline
+    note: Three minutes. Every time.
+- say: In my notes app, the code asked for bold handwriting, but that font would have drawn it thin anyway. I caught it before it shipped.
+  head: Bold that *wasn't*
+  tag: MY BUILD
+  card:
+    type: code
+    file: my notes app
+    code: 'asked for: [[good:bold]]
+
+      would draw: [[bad:thin]]
+
+      caught: [[good:before shipping]]'
+    stamp: CAUGHT
+- say: The ten edge-case questions is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 5 tomorrow.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - AI SAYS
+  - IT WORKS?
+  - '*CHECK 3 THINGS*'
+  layout: face
+  pose: whyyy-godd
+  side: right
+  kicker: Vibe Coding Fears · 4/7

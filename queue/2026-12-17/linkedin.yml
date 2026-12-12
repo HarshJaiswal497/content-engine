@@ -1,0 +1,52 @@
+platform: linkedin
+format: carousel
+scheduled_at: '2026-12-17T09:15:00+05:30'
+app: slipnote
+pillar: build-in-public
+text: 'Four small things I only found by using Slipnote myself. No test caught them.
+
+
+  1. Handwriting got clipped. Words came out as "best frien" because the last letters ran past the edge while they wrote on. The handwriting now has room for its overhang.
+
+
+  2. Quick taps went missing. Tapping the year wheel''s arrows while it was still gliding lost taps. Each tap now counts.
+
+
+  3. "Jump to the end" stopped short. On a long reading sheet, the list only estimated its own length, so the jump landed before the end.
+
+
+  4. A theme that was too much. The first version of one theme had curtains, leather and tooling. I asked for borders on one side, a darker page and black-edged buttons instead.
+
+
+  Tests check what you thought of. Using the app finds the rest.
+
+
+  Slipnote is in development. Waitlist:
+
+  https://harshjaiswal497.github.io/content-engine/slipnote/
+
+
+  #buildinpublic #flutter #productdesign'
+slides:
+- type: cover
+  kicker: Found by using it
+  title: '*4 small* things'
+- type: point
+  number: 1
+  title: Handwriting got *clipped*
+  body: '"best frien": now the writing has room for its overhang.'
+- type: point
+  number: 2
+  title: Quick taps went *missing*
+  body: Taps on a gliding year wheel were lost. Each one counts now.
+- type: point
+  number: 3
+  title: '"Jump to the end" *stopped short*'
+  body: The list only estimated its own length.
+- type: point
+  number: 4
+  title: A theme that was *too much*
+  body: Curtains and leather out. One-side borders, a darker page in.
+- type: cta
+  title: Follow the *build*
+  body: Slipnote is in development.
