@@ -6,10 +6,10 @@ pillar: lessons
 text: 'Five testers find about 85% of your app''s problems, if you watch them and don''t help.
 
 
-  That''s the Nielsen Norman Group''s rule for usability tests: five people show most problems, and three small rounds beat one big one. Send your app to five people, start from their phone with nothing installed, then watch and write down every place they stop. My notes app''s invite link didn''t work for a friend because the app wasn''t on their phone yet, so the link opened the browser.
+  That''s the Nielsen Norman Group''s rule for usability tests, an average: five people show most problems, and three small rounds beat one big one. Send your app to five people, start from their phone with nothing installed, then watch and write down every place they stop. My notes app''s invite link didn''t work for a friend because the app wasn''t on their phone yet, so the link opened the browser.
 
 
-  Vibe Coding Fears, part 6 of 7. The first-week launch checklist is free, link in my bio. Comment if it helped, or DM me your doubts.
+  Vibe Coding Fears, part 6 of 7. The first-week launch checklist is free, link in my bio. How many people have tried your app so far? Comment a number, or DM me your doubts.
 
 
   #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
@@ -26,7 +26,7 @@ slides:
 
       friend: [[bad:it just opens a website?]]'
     stamp: STUCK
-- say: That's the Nielsen Norman Group's rule for usability tests. Five people show most problems, and three small rounds beat one big one,
+- say: That's the Nielsen Norman Group's rule for usability tests, an average. Five people show most problems, and three small rounds beat one big one,
   head: Five people, *most* problems
   tag: RESEARCH
   card:
@@ -75,7 +75,7 @@ slides:
       why: [[bad:app not installed yet]]
 
       fix: [[good:install first, then join]]'
-- say: The first-week launch checklist is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 7 tomorrow.
+- say: 'The first-week launch checklist is free, link in my bio. How many people have tried your app so far? Comment a number, or DM me your doubts. Tomorrow: three habits before you ship.'
   head: Free guide in *bio*
   tag: FREE
   react: point_down

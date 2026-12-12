@@ -3,18 +3,18 @@ format: reel
 scheduled_at: '2026-12-14T12:30:00+05:30'
 app: personal
 pillar: lessons
-text: 'Don''t let AI design your app until you fix these 3 defaults: the same font, a purple gradient, a plain white page.
+text: 'Fix these three defaults before your AI designs your app. Or it will look like every other AI app.
 
 
-  Anthropic, the company behind Claude, wrote that without guidance its model almost always lands on these, because safe choices dominate what it learned from. The fix: name one real object as the style, ask for a font that isn''t the default, one strong colour and one accent. My own first themes only swapped colours and looked ugly, so each became one real thing, starting with a fridge door.
+  Anthropic, the company behind Claude, wrote that without guidance its model almost always lands on Inter font, a purple gradient on white and barely any animation, because safe choices dominate what it learned from. The fix: name one real object as the style, ask for a font that isn''t the default, one strong colour and one accent. My own first themes only swapped colours and looked ugly, so each became one real thing, starting with a fridge door.
 
 
-  Vibe Coding Fears, part 1 of 7. The not-AI-looking design guide is free, link in my bio. Comment if it helped, or DM me your doubts.
+  Vibe Coding Fears, part 1 of 7. The not-AI-looking design guide is free, link in my bio. Which default does your app have? Comment it, or DM me your doubts.
 
 
   #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
 slides:
-- say: Don't let AI design your app until you fix these three defaults. The same font, a purple gradient, and a plain white page.
+- say: Fix these three defaults before your AI designs your app. Or it will look like every other AI app.
   head: Three *defaults*, one AI look
   tag: THE FEAR · 1 OF 7
   react: shocked
@@ -24,11 +24,11 @@ slides:
     file: your-app.css
     code: 'font: [[bad:Inter]]
 
-      background: [[bad:purple gradient]]
+      background: [[bad:purple gradient on white]]
 
-      page: [[bad:plain white]]'
+      motion: [[bad:almost none]]'
     stamp: AI LOOK
-- say: Anthropic, the company behind Claude, wrote that without guidance its model almost always picks these, because safe choices fill what it learned from.
+- say: Anthropic, the company behind Claude, wrote that without guidance its model almost always picks Inter font, a purple gradient on white, and barely any animation, because safe choices fill what it learned from.
   head: Safe choices *win*
   tag: RESEARCH
   card:
@@ -74,7 +74,7 @@ slides:
 
       v2: [[good:a real fridge door]]'
     stamp: FIXED
-- say: The not-AI-looking design guide is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 2 tomorrow.
+- say: 'The not-AI-looking design guide is free, link in my bio. Which default does your app have? Comment it, or DM me your doubts. Tomorrow: the AI that deleted a company''s database.'
   head: Free guide in *bio*
   tag: FREE
   react: point_down

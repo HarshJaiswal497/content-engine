@@ -3,18 +3,18 @@ format: reel
 scheduled_at: '2026-12-16T12:30:00+05:30'
 app: personal
 pillar: lessons
-text: 'AI coding tools made up more than 200,000 package names that don''t exist.
+text: 'Your AI can invent two hundred thousand packages that don''t exist. That''s from one study. Here''s the ten second check before you install one.
 
 
-  A 2025 security study checked 576,000 AI code samples. The risk: anyone can publish a real package under a made-up name, with bad code inside. Before you install what your AI suggests, find it on the official package site and check it has real downloads and recent updates, or ask the AI to link the official page for each one. On my notes app the plugins were newer than the AI knew, so it read their real source first.
+  A 2025 security study had 16 AI models write 576,000 code samples and found over 200,000 package names that don''t exist. Paid models made them up about 5% of the time, free ones over 20%, and attackers can register those names with bad code inside. Before you install what your AI suggests, find it on the official package site and check it has real downloads and recent updates, or ask the AI to link the official page for each one. On my notes app the plugins were newer than the AI knew, so I had it read their real source before writing any code.
 
 
-  Vibe Coding Fears, part 3 of 7. The check-before-install list is free, link in my bio. Comment if it helped, or DM me your doubts.
+  Vibe Coding Fears, part 3 of 7. The check-before-install list is free, link in my bio. Ever installed one without checking? Comment yes or no, or DM me your doubts.
 
 
   #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
 slides:
-- say: AI coding tools made up more than two hundred thousand package names that don't exist.
+- say: Your AI can invent two hundred thousand packages that don't exist. That's from one study. Here's the ten second check before you install one.
   head: '*200,000+* fake packages'
   tag: THE FEAR · 3 OF 7
   react: shocked
@@ -26,7 +26,7 @@ slides:
 
       → [[bad:does this even exist?]]'
     stamp: MADE UP
-- say: A twenty twenty-five security study checked over half a million AI code samples. The danger is that anyone can publish a real package under a made-up name, with bad code inside,
+- say: A twenty twenty-five study had sixteen AI models write over half a million code samples. Paid models invented fake packages about five percent of the time, free ones over twenty, and attackers can register those names,
   head: Fake name, *real risk*
   tag: RESEARCH
   card:
@@ -34,7 +34,9 @@ slides:
     file: study · 2025
     code: 'code samples: [[good:576,000]]
 
-      made-up package names: [[bad:200,000+]]'
+      fake names found: [[bad:200,000+]]
+
+      paid models: ~5% · free: ~22%'
 - say: so before you install anything your AI suggests, find it on the official package site, and check it has real downloads and recent updates.
   head: Check *before* install
   tag: THE FIX
@@ -70,7 +72,7 @@ slides:
     code: 'plugins: [[bad:newer than the AI]]
 
       fix: [[good:read the real source first]]'
-- say: The check-before-install list is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 4 tomorrow.
+- say: 'The check-before-install list is free, link in my bio. Ever installed one without checking? Comment yes or no, or DM me your doubts. Tomorrow: why almost-right code is the worst kind.'
   head: Free guide in *bio*
   tag: FREE
   react: point_down

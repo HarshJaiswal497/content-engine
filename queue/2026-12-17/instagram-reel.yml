@@ -3,18 +3,18 @@ format: reel
 scheduled_at: '2026-12-17T12:30:00+05:30'
 app: personal
 pillar: lessons
-text: 'Two out of three developers say AI''s worst habit is code that''s almost right.
+text: 'Never accept done from your AI until you run these three checks. Almost right is the dangerous kind.
 
 
   In Stack Overflow''s 2025 survey, 66% named almost-right AI answers their top frustration and 45% said debugging AI code takes longer. So never accept "done": ask the AI how you can check it in three steps, then run it, look at the real screen and try one weird case. In my notes app the code asked for bold handwriting, but the font would have drawn it thin. Caught before it shipped.
 
 
-  Vibe Coding Fears, part 4 of 7. The ten edge-case questions is free, link in my bio. Comment if it helped, or DM me your doubts.
+  Vibe Coding Fears, part 4 of 7. The ten edge-case questions is free, link in my bio. When did AI last say done and it wasn''t? Comment it, or DM me your doubts.
 
 
   #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
 slides:
-- say: Two out of three developers say AI's worst habit is code that's almost right.
+- say: Never accept done from your AI until you run these three checks. Almost right is the dangerous kind.
   head: 'Pov: *"works perfectly"*'
   tag: THE FEAR · 4 OF 7
   react: thinking
@@ -77,7 +77,7 @@ slides:
 
       caught: [[good:before shipping]]'
     stamp: CAUGHT
-- say: The ten edge-case questions is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 5 tomorrow.
+- say: 'The ten edge-case questions are free, link in my bio. When did AI last say done and it wasn''t? Comment it, or DM me your doubts. Tomorrow: the study where AI made developers slower.'
   head: Free guide in *bio*
   tag: FREE
   react: point_down

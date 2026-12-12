@@ -3,18 +3,18 @@ format: reel
 scheduled_at: '2026-12-18T12:30:00+05:30'
 app: personal
 pillar: lessons
-text: 'Developers using AI were 19% slower, and still believed they were 20% faster.
+text: 'You could be nineteen percent slower with AI and never notice. One study found exactly that.
 
 
   That''s METR''s 2025 study: 16 experienced developers, 246 real tasks in projects they knew well. The time went to prompting, waiting and checking. The fix: write one line saying what done looks like before you prompt, keep each task small, and if two prompts fail, stop and rethink. I shipped my gym app''s cardio as two small pushes, 30 minutes apart, each tested on my phone.
 
 
-  Vibe Coding Fears, part 5 of 7. The phase plan template is free, link in my bio. Comment if it helped, or DM me your doubts.
+  Vibe Coding Fears, part 5 of 7. The phase plan template is free, link in my bio. Does AI make you faster or slower? Comment your honest guess, or DM me your doubts.
 
 
   #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
 slides:
-- say: Developers using AI were nineteen percent slower, and still believed they were twenty percent faster.
+- say: You could be nineteen percent slower with AI and never notice. One study found exactly that.
   head: '*19%* slower, felt faster'
   tag: THE FEAR · 5 OF 7
   react: shocked
@@ -75,7 +75,7 @@ slides:
       push 2: [[good:30 min later]]
 
       each: tested on my phone'
-- say: The phase plan template is free, link in my bio. Comment if it helped, or DM me your doubts. Follow for part 6 tomorrow.
+- say: 'The phase plan template is free, link in my bio. Does AI make you faster or slower? Comment your honest guess, or DM me your doubts. Tomorrow: the five-tester test.'
   head: Free guide in *bio*
   tag: FREE
   react: point_down
