@@ -27,6 +27,13 @@ Since 29 Nov the Reels say "free guide, link in my bio" (no comment word). The c
 | (bio) | Build With AI 5: Phase Plan Template (reused) | https://drive.google.com/file/d/13VDgrD4Lsxv1Acdkj0v7-UtaT_EvfBi8/view?usp=drivesdk | Fri 11 Dec 2026 |
 | (bio) | Build With AI 6: My Portfolio-Building AI Workflow (reused) | https://drive.google.com/file/d/1dw6ekN_lsyfMqrMRTH6uDICT6pLi4J7z/view?usp=drivesdk | Sat 12 Dec 2026 |
 | (bio) | Build With AI 7: First-Week Launch Checklist (reused) | https://drive.google.com/file/d/1l00xCGBk3eMqgOER6G4tIJhEVaBMxqJI/view?usp=drivesdk | Sun 13 Dec 2026 |
+| (bio) | Vibe Coding Fears 1: The Not-AI-Looking Design Guide (new) | PENDING: Harsh to make the PDF and upload it before Mon 14 Dec | Mon 14 Dec 2026 |
+| (bio) | Vibe Coding Fears 2: The Save-Points Checklist (new) | PENDING: Harsh to make the PDF and upload it before Tue 15 Dec | Tue 15 Dec 2026 |
+| (bio) | Vibe Coding Fears 3: The Check-Before-Install List (new) | PENDING: Harsh to make the PDF and upload it before Wed 16 Dec | Wed 16 Dec 2026 |
+| (bio) | Vibe Coding Fears 4: Ten Edge-Case Questions (reused) | https://drive.google.com/file/d/1HPeS1hSaWYhkIfDiWvEeNw5aj1uHjNZc/view?usp=drivesdk | Thu 17 Dec 2026 |
+| (bio) | Vibe Coding Fears 5: Phase Plan Template (reused) | https://drive.google.com/file/d/13VDgrD4Lsxv1Acdkj0v7-UtaT_EvfBi8/view?usp=drivesdk | Fri 18 Dec 2026 |
+| (bio) | Vibe Coding Fears 6: First-Week Launch Checklist (reused) | https://drive.google.com/file/d/1l00xCGBk3eMqgOER6G4tIJhEVaBMxqJI/view?usp=drivesdk | Sat 19 Dec 2026 |
+| (bio) | Vibe Coding Fears 7: Spec and Rules Template (reused) | https://drive.google.com/file/d/1NuynA2WgG4rRgnn6GOQ-2gAADJGr9eNa/view?usp=drivesdk | Sun 20 Dec 2026 |
 
 ## Reply to send
 
