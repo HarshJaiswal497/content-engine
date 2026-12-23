@@ -290,3 +290,5 @@
 {"id": "queue/2026-12-23/instagram-reel", "status": "failed", "at": "2026-12-23T07:03:14+00:00", "attempts": 1, "error": "PublishError: Instagram container 17921231148355399 ERROR: ERROR"}
 {"id": "queue/2026-12-23/instagram-reel", "status": "failed", "at": "2026-12-23T07:08:29+00:00", "attempts": 2, "error": "PublishError: Instagram container 17921232123355399 ERROR: ERROR"}
 {"id": "queue/2026-12-23/instagram-reel", "status": "failed", "at": "2026-12-23T07:14:10+00:00", "attempts": 3, "error": "PublishError: Instagram container 17921232912355399 ERROR: ERROR"}
+{"id": "queue/2026-12-23/instagram", "status": "published", "at": "2026-12-23T14:02:40+00:00", "remote_id": "17942693046410379", "url": "https://www.instagram.com/p/DhSy9_XkRVF/", "note": null, "attempts": 1}
+{"id": "queue/2026-12-23/instagram#facebook", "status": "published", "at": "2026-12-23T14:02:50+00:00", "remote_id": "1458233884029192_122123682777518200", "url": "https://www.facebook.com/1458233884029192_122123682777518200", "attempts": 1}
