@@ -297,3 +297,4 @@
 {"id": "queue/2026-12-24/instagram-reel", "status": "failed", "at": "2026-12-24T07:09:18+00:00", "attempts": 2, "error": "PublishError: Instagram container 17921440071355399 ERROR: ERROR"}
 {"id": "queue/2026-12-24/instagram-reel", "status": "failed", "at": "2026-12-24T07:14:33+00:00", "attempts": 3, "error": "PublishError: Instagram container 17921440314355399 ERROR: ERROR"}
 {"id": "queue/2026-12-25/linkedin", "status": "published", "at": "2026-12-25T03:47:25+00:00", "remote_id": "urn:li:share:7542073491865374720", "url": "https://www.linkedin.com/feed/update/urn:li:share:7542073491865374720/", "note": null, "attempts": 1}
+{"id": "queue/2026-12-25/instagram-reel", "status": "failed", "at": "2026-12-25T07:00:29+00:00", "attempts": 1, "error": "PublishError: Instagram container 17921708733355399 ERROR: ERROR"}
