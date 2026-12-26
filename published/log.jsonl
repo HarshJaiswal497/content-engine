@@ -302,3 +302,4 @@
 {"id": "queue/2026-12-25/instagram-reel", "status": "failed", "at": "2026-12-25T07:10:59+00:00", "attempts": 3, "error": "PublishError: Instagram container 17921709903355399 ERROR: ERROR"}
 {"id": "queue/2026-12-25/instagram", "status": "published", "at": "2026-12-25T14:02:58+00:00", "remote_id": "18237716953334505", "url": "https://www.instagram.com/p/DhX8l4OFSvU/", "note": null, "attempts": 1}
 {"id": "queue/2026-12-25/instagram#facebook", "status": "published", "at": "2026-12-25T14:03:11+00:00", "remote_id": "1458233884029192_122124164589518200", "url": "https://www.facebook.com/1458233884029192_122124164589518200", "attempts": 1}
+{"id": "queue/2026-12-26/linkedin", "status": "published", "at": "2026-12-26T03:45:15+00:00", "remote_id": "urn:li:ugcPost:7542435333909561344", "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542435333909561344/", "note": null, "attempts": 1}
