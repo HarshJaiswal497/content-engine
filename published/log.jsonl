@@ -309,3 +309,4 @@
 {"id": "queue/2026-12-27/linkedin", "status": "published", "at": "2026-12-27T03:48:43+00:00", "remote_id": "urn:li:share:7542798593443713025", "url": "https://www.linkedin.com/feed/update/urn:li:share:7542798593443713025/", "note": null, "attempts": 1}
 {"id": "queue/2026-12-27/instagram-reel", "status": "failed", "at": "2026-12-27T07:01:14+00:00", "attempts": 1, "error": "PublishError: Instagram container 17922151107355399 ERROR: ERROR"}
 {"id": "queue/2026-12-27/instagram-reel", "status": "failed", "at": "2026-12-27T07:06:27+00:00", "attempts": 2, "error": "PublishError: Instagram container 17922151584355399 ERROR: ERROR"}
+{"id": "queue/2026-12-27/instagram-reel", "status": "failed", "at": "2026-12-27T07:11:41+00:00", "attempts": 3, "error": "PublishError: Instagram container 17922151944355399 ERROR: ERROR"}
