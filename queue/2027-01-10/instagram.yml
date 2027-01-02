@@ -1,0 +1,34 @@
+platform: instagram
+format: carousel
+scheduled_at: '2027-01-10T19:30:00+05:30'
+app: slipnote
+pillar: feature-spotlight
+text: 'A fridge door. A record sleeve. A rainy window at night. Pick a theme for a circle in Slipnote and its home-screen widget changes
+  too, not only the screens inside. Everyone picks their own, so yours can be Midnight while theirs is Sticker Pop. Waitlist link in
+  bio.
+
+
+  #slipnote #homescreenwidget #androidwidgets #aesthetic #handwritten #appdesign #buildinpublic'
+slides:
+- type: cover
+  kicker: Slipnote
+  title: Themes reach the *widget* too
+- type: point
+  number: 1
+  title: '*Fridge Door*'
+  body: The note held up by one red magnet.
+- type: point
+  number: 2
+  title: '*Groove*'
+  body: The note sits in a record sleeve.
+- type: point
+  number: 3
+  title: '*Midnight*'
+  body: A rainy window, fairy lights and a candle.
+- type: point
+  number: 4
+  title: '*Eight* in all, each its own'
+  body: You pick yours. Your friend picks theirs.
+- type: cta
+  title: Join the *waitlist*
+  body: Link in bio

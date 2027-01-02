@@ -1,0 +1,57 @@
+platform: linkedin
+format: carousel
+scheduled_at: '2027-01-07T09:15:00+05:30'
+app: slipnote
+pillar: engineering-deep-dive
+text: 'Slipnote never stores your drawing as an image.
+
+
+  A note is saved as strokes: which pen, which colour, and the points your finger passed through, on a grid from 0 to 1000. Three things
+  come out of that one choice.
+
+
+  1. It''s small. A drawing is a few KB.
+
+
+  2. It''s sharp at any size. The same note is drawn fresh for a small widget, a large one or the full screen, so nothing gets stretched.
+
+
+  3. It can be replayed. Each point remembers when it was drawn, so a friend can watch the note being written, in its own rhythm, in
+  6 seconds at most.
+
+
+  A plain picture couldn''t be replayed at all.
+
+
+  Store what happened, and you can always make the picture later.
+
+
+  Slipnote is in development. Waitlist:
+
+  https://harshjaiswal497.github.io/content-engine/slipnote/
+
+
+  #buildinpublic #flutter #softwareengineering'
+slides:
+- type: cover
+  kicker: How Slipnote works
+  title: Your drawing *isn't an image*
+- type: point
+  number: 1
+  title: It's saved as *strokes*
+  body: Pen, colour and points on a 0 to 1000 grid.
+- type: point
+  number: 2
+  title: So it's *small*
+  body: A few KB per drawing.
+- type: point
+  number: 3
+  title: It's *sharp* anywhere
+  body: Drawn fresh for every widget size and for full screen.
+- type: point
+  number: 4
+  title: And it can be *replayed*
+  body: Each point remembers when it was drawn. 6 seconds at most.
+- type: cta
+  title: Follow the *build*
+  body: Slipnote is in development.

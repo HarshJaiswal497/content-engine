@@ -1,0 +1,49 @@
+platform: linkedin
+format: carousel
+scheduled_at: '2027-01-05T09:15:00+05:30'
+app: setalytix
+pillar: engineering-deep-dive
+text: 'Switching kg to lbs in my gym app felt rough. That was my own complaint, on 17 October, the week Setalytix went live.
+
+
+  It got two fixes the same day. A pill that slides instead of jumping. And a new order: the switch flips the moment you tap it, and
+  the save happens behind it.
+
+
+  What if the save fails? It flips back, so the screen never claims something that isn''t stored.
+
+
+  That second half is easy to skip, so it has 2 tests: one that it flips instantly, one that it goes back on failure. Your history isn''t
+  at risk either way. Every weight is stored in kg, and lbs is only how it''s shown.
+
+
+  Act fast on screen, and always have a way back.
+
+
+  https://app.setalytix.in
+
+
+  #buildinpublic #webdev #ux'
+slides:
+- type: cover
+  kicker: Setalytix build log
+  title: Flip first, *save after*
+- type: point
+  number: 1
+  title: Switching felt *rough*
+  body: 'Charts and History, kg and lbs: both jumped.'
+- type: point
+  number: 2
+  title: Now it moves on *tap*
+  body: The save happens behind it.
+- type: point
+  number: 3
+  title: If the save fails, it *goes back*
+  body: The screen never claims something that is not stored.
+- type: point
+  number: 4
+  title: '*Two* tests hold it'
+  body: Flips instantly. Goes back on failure.
+- type: cta
+  title: Try it *free*
+  body: app.setalytix.in

@@ -1,0 +1,22 @@
+platform: youtube
+format: short
+scheduled_at: '2027-01-09T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: Is My App Idea Good? Why AI Always Says Yes
+  description: 'AI assistants lean towards agreeing with you. The prompt that gets you an honest answer about your app idea. The argue-with-me
+    prompts are free, link in my bio.
+
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - app idea
+  - ai sycophancy
+  - validate app idea
+  - build an app with ai
+  - vibe coding
+  - beginner

@@ -1,0 +1,33 @@
+platform: instagram
+format: carousel
+scheduled_at: '2027-01-08T19:30:00+05:30'
+app: setalytix
+pillar: feature-spotlight
+text: 'Starting at the gym this January? You don''t need a perfect plan. Pick one of 3 starter splits, swap in what your gym has, and
+  tap ✓ after each set. Next time the weights are already filled in. Free at app.setalytix.in (link in bio).
+
+
+  #setalytix #gymbeginner #newyearfitness #pushpulllegs #workouttracker #gymapp #buildinpublic'
+slides:
+- type: cover
+  kicker: Setalytix
+  title: First gym week? *Start here*
+- type: point
+  number: 1
+  title: Pick a *starter split*
+  body: Push/Pull/Legs, Upper/Lower or Full Body.
+- type: point
+  number: 2
+  title: '*30* exercises built in'
+  body: Missing one? Add your own.
+- type: point
+  number: 3
+  title: Tap ✓ after *each set*
+  body: It saves the set and starts a 90 second rest.
+- type: point
+  number: 4
+  title: Next time, it *remembers*
+  body: Weight and reps are already filled in.
+- type: cta
+  title: Try it *free*
+  body: app.setalytix.in

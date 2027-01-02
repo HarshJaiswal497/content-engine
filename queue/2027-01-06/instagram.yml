@@ -1,0 +1,34 @@
+platform: instagram
+format: carousel
+scheduled_at: '2027-01-06T19:30:00+05:30'
+app: slipnote
+pillar: feature-spotlight
+text: 'One for your person. One for the friend group. One for family. In Slipnote every circle gets its own widget, in three sizes,
+  and you can keep as many as you like on one home screen. Your own notes never replace theirs. Slipnote is in development, waitlist
+  link in bio.
+
+
+  #slipnote #homescreenwidget #androidwidgets #bestfriends #handwritten #familytime #buildinpublic'
+slides:
+- type: cover
+  kicker: Slipnote
+  title: Your people, *side by side*
+- type: point
+  number: 1
+  title: One widget *per circle*
+  body: Your person, your friend group, your family.
+- type: point
+  number: 2
+  title: '*Three* sizes'
+  body: Small, medium or large. Mix them.
+- type: point
+  number: 3
+  title: A pair shows *their latest*
+  body: Your own note never replaces it.
+- type: point
+  number: 4
+  title: A group keeps *everyone*
+  body: It stays on the newest note. Tap to step through the rest.
+- type: cta
+  title: Join the *waitlist*
+  body: Link in bio

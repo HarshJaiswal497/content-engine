@@ -1,0 +1,33 @@
+platform: instagram
+format: carousel
+scheduled_at: '2027-01-04T19:30:00+05:30'
+app: setalytix
+pillar: feature-spotlight
+text: 'First week back at the gym? Don''t guess your weights. If you''ve been away 21 days or more, Setalytix repeats your last weight
+  instead of pushing you up. Hit every rep goal again and it goes back to adding. Free at app.setalytix.in (link in bio).
+
+
+  #setalytix #backtothegym #progressiveoverload #gymapp #workouttracker #strengthtraining #buildinpublic'
+slides:
+- type: cover
+  kicker: Setalytix
+  title: Back after a *break?*
+- type: point
+  number: 1
+  title: It *noticed*
+  body: Away 21 days or more? Setalytix counts that as a break.
+- type: point
+  number: 2
+  title: No jump *up*
+  body: It repeats your last weight instead of adding more.
+- type: point
+  number: 3
+  title: Your sets are *filled in*
+  body: Weight and reps are ready when you open the workout.
+- type: point
+  number: 4
+  title: Then you *climb* again
+  body: Hit the rep goal on every set and the weight goes up.
+- type: cta
+  title: Try it *free*
+  body: app.setalytix.in

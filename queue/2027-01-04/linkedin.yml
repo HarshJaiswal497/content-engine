@@ -1,0 +1,29 @@
+platform: linkedin
+format: text
+scheduled_at: '2027-01-04T09:15:00+05:30'
+app: slipnote
+pillar: engineering-deep-dive
+text: 'A whole drawing fits in about 850 bytes. That changed how Slipnote delivers it.
+
+
+  When a friend sends you a doodle, a push message wakes your phone and the widget on your home screen updates. The obvious way to build
+  that: the push says "there''s a new note", then the phone goes and fetches it.
+
+
+  But a push message can carry up to 4 KB of its own data, and a small drawing, stored as pen strokes and compressed, came to about
+  850 bytes in my first tests. So the drawing rides inside the push. The phone that wakes up already has everything it needs to paint
+  the widget, with no trip to the database.
+
+
+  Bigger drawings and photos still take the longer road. Small ones don''t have to.
+
+
+  Before adding a request, check whether the message you''re already sending has room.
+
+
+  Slipnote is in development. Waitlist:
+
+  https://harshjaiswal497.github.io/content-engine/slipnote/
+
+
+  #buildinpublic #android #flutter'

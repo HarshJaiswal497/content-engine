@@ -1,0 +1,54 @@
+platform: linkedin
+format: carousel
+scheduled_at: '2027-01-09T09:15:00+05:30'
+app: slipnote
+pillar: engineering-deep-dive
+text: 'A square note on a wide widget leaves an awkward question: where do the buttons go?
+
+
+  In Slipnote, nothing is allowed to cover a friend''s note. But a widget also has to show who sent it and a pen button to doodle back.
+  And it''s not one case.
+
+
+  That''s 3 note shapes (square, 2:1 wide, 2:3 tall) on 3 widget sizes, all resizable. So the app doesn''t keep a rule for each one.
+  It tries 2 layouts: controls below the note, and controls in a strip beside it. It measures both.
+
+
+  Whichever leaves the note bigger wins.
+
+
+  The same maths does a second job. When you start a note, it can suggest the shape that suits your friend''s widget.
+
+
+  When the cases keep multiplying, decide what "better" means and let the code compare.
+
+
+  Slipnote is in development. Waitlist:
+
+  https://harshjaiswal497.github.io/content-engine/slipnote/
+
+
+  #buildinpublic #android #productdesign'
+slides:
+- type: cover
+  kicker: Slipnote layout
+  title: Where do the *buttons* go?
+- type: point
+  number: 1
+  title: Nothing covers *the note*
+  body: But the widget needs a name and a pen button.
+- type: point
+  number: 2
+  title: Try controls *below*
+  body: Measure how big the note can be.
+- type: point
+  number: 3
+  title: Try controls *beside*
+  body: Measure again.
+- type: point
+  number: 4
+  title: Keep the *bigger* note
+  body: One rule, for any shape and any widget size.
+- type: cta
+  title: Follow the *build*
+  body: Slipnote is in development.

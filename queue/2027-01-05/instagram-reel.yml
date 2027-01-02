@@ -1,0 +1,105 @@
+platform: instagram
+format: reel
+scheduled_at: '2027-01-05T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Someone already built your app idea? Do these three things before you quit.
+
+
+  An app people already use means people already want it. So read its one-star reviews, write down the complaint that keeps coming back,
+  and build the version that fixes that one thing first. Before I wrote the plan for my notes app, I read about a thousand reviews of
+  apps like it. The biggest complaint was streaks that delete your notes, so mine has no streaks.
+
+
+  AI App Doubts, part 2 of 7. The one-page idea check is free, link in my bio. What''s your idea? Comment it in one line, or DM me your
+  doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Someone already built your app idea? Do these three things before you quit.
+  head: 'Pov: *"it already exists"*'
+  tag: THE DOUBT · 2 OF 7
+  react: shocked
+  react_at: already
+  card:
+    type: code
+    file: chat
+    code: 'you: I have [[good:a genius idea]]
+
+      search: [[bad:here are 40 of them]]
+
+      you: …'
+    stamp: TAKEN?
+- say: Here's the twist. An app people already use means people already want it. An empty search can mean nobody asked,
+  head: Taken can be *good*
+  tag: THE TWIST
+  card:
+    type: code
+    file: search result
+    code: '40 apps → [[good:people want this]]
+
+      0 apps → [[bad:maybe nobody does]]'
+- say: so one, open the biggest one and read only its one-star reviews. Two, write down the complaint that keeps coming back.
+  head: Read the *one-stars*
+  tag: STEPS 1 + 2
+  react: thinking
+  react_at: complaint
+  card:
+    type: flow
+    file: before you quit
+    nodes:
+    - title: Open it
+      sub: the biggest one
+    - title: One-stars
+      sub: read only those
+    - title: Repeat
+      sub: same complaint?
+    note: Angry users write your to-do list.
+- say: Three, build the version that fixes that one thing first. You don't need to beat the whole app.
+  head: Fix *one* complaint
+  tag: STEP 3
+  react: cheer
+  react_at: one
+  card:
+    type: code
+    file: my-app.txt
+    code: 'Like the big one,
+
+      but it never [[good:does the thing
+
+      people complain about]].'
+- say: Before I planned my notes app, I read about a thousand reviews of apps like it. The biggest complaint was streaks that delete
+    your notes, so mine has no streaks.
+  head: About *1,000* reviews
+  tag: MY BUILD
+  card:
+    type: code
+    file: my notes app
+    code: 'read: [[good:about 1,000 reviews]]
+
+      top complaint: [[bad:streaks delete notes]]
+
+      mine: [[good:no streaks]]'
+- say: 'The one-page idea check is free, link in my bio. What''s your idea? Comment it in one line, or DM me your doubts. Tomorrow:
+    why your AI forgets what you said.'
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - IDEA
+  - ALREADY
+  - '*TAKEN?*'
+  layout: face
+  pose: sad-pout
+  side: right
+  kicker: AI App Doubts · 2/7

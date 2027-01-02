@@ -1,0 +1,104 @@
+platform: instagram
+format: reel
+scheduled_at: '2027-01-08T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Don''t wait for the app store, launch your first app in three steps.
+
+
+  Make your first version a web app. It opens from a link, on Android and iPhone, and people can add it to their home screen like any
+  other app. Ask your AI to make it installable, put it online, then test it on a real phone. The honest catch: a web app can''t reach
+  everything. My gym app is a web app with 15+ users and no store download, but it can''t read the phone''s step sensor, so I left step
+  counting out.
+
+
+  AI App Doubts, part 5 of 7. The first-week launch checklist is free, link in my bio. Web app or store app first? Comment your pick,
+  or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Don't wait for the app store, launch your first app in three steps.
+  head: '*Zero* app stores'
+  tag: THE DOUBT · 5 OF 7
+  react: cheer
+  react_at: launch
+  card:
+    type: code
+    file: launch plan
+    code: 'app store first: [[bad:wait]]
+
+      web link first: [[good:go]]'
+    stamp: GO
+- say: Your first version can be a web app. It opens from a link, on Android and iPhone, and people can add it to their home screen,
+  head: Start with a *web app*
+  tag: THE TWIST
+  card:
+    type: flow
+    file: how it reaches them
+    nodes:
+    - title: Link
+      sub: you send it
+    - title: Browser
+      sub: it just opens
+    - title: Home screen
+      sub: they add it
+    note: No download page needed.
+- say: so step one, ask your AI to make the web app installable, with a name and an icon.
+  head: Ask for *installable*
+  tag: STEP 1
+  card:
+    type: code
+    file: prompt
+    code: 'Make this web app [[good:installable]]:
+
+      name, icon, full screen
+
+      from the home screen.'
+- say: Step two, put it online and open the link on a real phone. Step three, send that link to one person, and don't explain anything.
+  head: Real phone, *one person*
+  tag: STEPS 2 + 3
+  react: thinking
+  react_at: phone
+  card:
+    type: code
+    file: checklist
+    code: 'online: [[good:yes]]
+
+      opened on a real phone: [[good:yes]]
+
+      sent to one person: [[good:yes]]'
+- say: 'My gym app works like this. Fifteen plus people use it, no store download. The catch: it can''t read the phone''s step sensor,
+    so I left step counting out.'
+  head: '*15+ users*, no store'
+  tag: MY BUILD
+  card:
+    type: code
+    file: my gym app
+    code: 'store download: [[good:none]]
+
+      users: [[good:15+]]
+
+      step counting: [[bad:not possible here]]'
+- say: 'The first-week launch checklist is free, link in my bio. Web app or store app first? Comment your pick, or DM me your doubts.
+    Tomorrow: the AI that loves every idea.'
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - LAUNCH
+  - YOUR APP
+  - '*NO STORE*'
+  layout: face
+  pose: phone
+  side: right
+  kicker: AI App Doubts · 5/7

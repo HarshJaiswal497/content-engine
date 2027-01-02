@@ -1,0 +1,22 @@
+platform: youtube
+format: short
+scheduled_at: '2027-01-04T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: Do You Need to Learn to Code to Build an App With AI?
+  description: 'One study found engineers who used AI scored 17 points lower on a quiz. What the good scorers did differently, and the
+    prompt to copy it. The six-step roadmap is free, link in my bio.
+
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - vibe coding
+  - learn to code
+  - build an app with ai
+  - no code
+  - ai coding
+  - beginner

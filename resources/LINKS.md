@@ -34,6 +34,13 @@ Since 29 Nov the Reels say "free guide, link in my bio" (no comment word). The c
 | (bio) | Vibe Coding Fears 5: Phase Plan Template (reused) | https://drive.google.com/file/d/13VDgrD4Lsxv1Acdkj0v7-UtaT_EvfBi8/view?usp=drivesdk | Fri 18 Dec 2026 |
 | (bio) | Vibe Coding Fears 6: First-Week Launch Checklist (reused) | https://drive.google.com/file/d/1l00xCGBk3eMqgOER6G4tIJhEVaBMxqJI/view?usp=drivesdk | Sat 19 Dec 2026 |
 | (bio) | Vibe Coding Fears 7: Spec and Rules Template (reused) | https://drive.google.com/file/d/1NuynA2WgG4rRgnn6GOQ-2gAADJGr9eNa/view?usp=drivesdk | Sun 20 Dec 2026 |
+| (bio) | AI App Doubts 1: The Six-Step Roadmap (reused) | https://drive.google.com/file/d/1iRNoHbNtYshqQiQ8FhoE8QHsk6H2XSZS/view?usp=drivesdk | Mon 4 Jan 2027 |
+| (bio) | AI App Doubts 2: One-Page Idea Check (reused) | https://drive.google.com/file/d/13zAeLovBfNCnKvQ-lOXUzo-bAMaOa-6m/view?usp=drivesdk | Tue 5 Jan 2027 |
+| (bio) | AI App Doubts 3: Spec and Rules Template (reused) | https://drive.google.com/file/d/1NuynA2WgG4rRgnn6GOQ-2gAADJGr9eNa/view?usp=drivesdk | Wed 6 Jan 2027 |
+| (bio) | AI App Doubts 4: The Before-You-Click-Yes Checklist (new) | PENDING: Harsh to make the PDF and upload it before Thu 7 Jan | Thu 7 Jan 2027 |
+| (bio) | AI App Doubts 5: First-Week Launch Checklist (reused) | https://drive.google.com/file/d/1l00xCGBk3eMqgOER6G4tIJhEVaBMxqJI/view?usp=drivesdk | Fri 8 Jan 2027 |
+| (bio) | AI App Doubts 6: The Argue-With-Me Prompts (new) | PENDING: Harsh to make the PDF and upload it before Sat 9 Jan | Sat 9 Jan 2027 |
+| (bio) | AI App Doubts 7: Phase Plan Template (reused) | https://drive.google.com/file/d/13VDgrD4Lsxv1Acdkj0v7-UtaT_EvfBi8/view?usp=drivesdk | Sun 10 Jan 2027 |
 
 ## Reply to send
 

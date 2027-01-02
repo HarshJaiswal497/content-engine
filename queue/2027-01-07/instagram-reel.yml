@@ -1,0 +1,109 @@
+platform: instagram
+format: reel
+scheduled_at: '2027-01-07T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Stop clicking yes until you ask your AI these three questions. People approve 93% of what it asks.
+
+
+  That number comes from Anthropic, about the permission prompts in its own coding tool. They call it approval fatigue: you stop reading.
+  Their own incident list includes an agent that deleted remote branches after misreading an instruction. So before yes, ask what it
+  does, what it can delete, and how you undo it. On my notes app, one command the AI ran froze my terminal, because it had left a test
+  tool running in the background.
+
+
+  AI App Doubts, part 4 of 7. The before-you-click-yes checklist is free, link in my bio. Do you read them before you click? Comment
+  your honest answer, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Stop clicking yes until you ask your AI these three questions. People approve ninety-three percent of what it asks.
+  head: '*93%* just click yes'
+  tag: THE DOUBT · 4 OF 7
+  react: shocked
+  react_at: 'yes'
+  card:
+    type: code
+    file: terminal
+    code: 'AI: can I run this?
+
+      you: [[bad:yes]]
+
+      AI: and this?
+
+      you: [[bad:yes yes yes]]'
+    stamp: UNREAD
+- say: That number is from Anthropic, about its own coding tool. They call it approval fatigue, and their incident list includes an
+    agent that misread an instruction and deleted branches,
+  head: '*Approval* fatigue'
+  tag: RESEARCH
+  card:
+    type: code
+    file: incident
+    code: 'asked: clean up [[good:old branches]]
+
+      done: [[bad:deleted remote branches]]'
+- say: so before you click yes, ask three things. What does it do? What can it delete? How do I undo it?
+  head: Three *questions*
+  tag: THE FIX
+  react: cheer
+  react_at: three
+  card:
+    type: flow
+    file: before yes
+    nodes:
+    - title: Does?
+      sub: in plain words
+    - title: Deletes?
+      sub: files, data
+    - title: Undo?
+      sub: one way back
+    note: No undo? Then not yet.
+- say: Or paste this at the start, so it has to explain before it runs anything.
+  head: Paste this *prompt*
+  tag: TRY IT
+  card:
+    type: code
+    file: prompt
+    code: 'Before you run a command, tell me
+
+      [[good:what it does]], [[bad:what it can delete]]
+
+      and [[good:how to undo it]]. Then wait.'
+- say: On my notes app, one command the AI ran froze my terminal. It had left a test tool running in the background, so now a small
+    script starts it and stops it.
+  head: Mine *froze*
+  tag: MY BUILD
+  react: thinking
+  react_at: froze
+  card:
+    type: code
+    file: my notes app
+    code: 'ran: [[good:start tests]]
+
+      left behind: [[bad:a tool still running]]
+
+      fix: [[good:a script that stops it]]'
+- say: 'The before-you-click-yes checklist is free, link in my bio. Do you read them before you click? Comment your honest answer, or
+    DM me your doubts. Tomorrow: launching without an app store.'
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - YOU CLICK
+  - YES TO
+  - '*93% OF IT*'
+  layout: face
+  pose: surprised
+  side: right
+  kicker: AI App Doubts · 4/7

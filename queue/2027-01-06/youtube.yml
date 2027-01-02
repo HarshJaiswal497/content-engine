@@ -1,0 +1,22 @@
+platform: youtube
+format: short
+scheduled_at: '2027-01-06T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: Why Does AI Forget What You Said? Fix Long Chats
+  description: 'Why long AI chats go wrong, and the handoff note that gives you a clean start. The spec and rules template is free,
+    link in my bio.
+
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - vibe coding
+  - ai forgets context
+  - context window
+  - ai coding
+  - build an app with ai
+  - beginner

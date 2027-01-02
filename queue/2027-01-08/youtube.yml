@@ -1,0 +1,22 @@
+platform: youtube
+format: short
+scheduled_at: '2027-01-08T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: Launch an App Without the App Store? 3 Steps, With AI
+  description: 'Your first app doesn''t need an app store. How to launch it as a web app people add to their home screen, and the one
+    catch. The first-week launch checklist is free, link in my bio.
+
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - publish an app
+  - web app
+  - pwa
+  - build an app with ai
+  - vibe coding
+  - beginner

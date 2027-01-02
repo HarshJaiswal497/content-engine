@@ -1,0 +1,22 @@
+platform: youtube
+format: short
+scheduled_at: '2027-01-05T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: App Idea Already Taken? Do These 3 Things Before You Quit
+  description: 'Someone already built your app idea? That can be good news. Three steps to find the gap they left. The one-page idea
+    check is free, link in my bio.
+
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - app idea
+  - app idea already exists
+  - build an app with ai
+  - vibe coding
+  - startup ideas
+  - beginner

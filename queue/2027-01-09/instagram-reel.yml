@@ -1,0 +1,106 @@
+platform: instagram
+format: reel
+scheduled_at: '2027-01-09T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Stop asking AI if your app idea is good, ask it for three reasons it will fail. All five assistants in one study told people
+  what they wanted to hear.
+
+
+  The study is from Anthropic, and the habit has a name: sycophancy, matching what you believe over what''s true. They also found people
+  tend to prefer the answer that agrees with them. The study is a few years old, so treat it as a warning, not a score. Ask for reasons
+  it will fail instead, then check with something real. I checked my gym app''s rules against my own training spreadsheet: they agreed
+  on 31 of 31 calls.
+
+
+  AI App Doubts, part 6 of 7. The argue-with-me prompts are free, link in my bio. What did AI last call a great idea? Comment it, or
+  DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Stop asking AI if your app idea is good, ask it for three reasons it will fail. All five assistants in one study told people
+    what they wanted to hear.
+  head: 'Pov: *"Brilliant idea!"*'
+  tag: THE DOUBT · 6 OF 7
+  react: cheer
+  react_at: five
+  card:
+    type: code
+    file: chat
+    code: 'you: an app for [[bad:wet socks]]?
+
+      AI: [[good:Brilliant! Huge market!]]
+
+      you: I knew it'
+    stamp: YES MAN
+- say: It's an Anthropic study, and the habit has a name, sycophancy. And we make it worse, because people tend to prefer the answer
+    that agrees with them,
+  head: We *like* the yes
+  tag: RESEARCH
+  card:
+    type: code
+    file: which answer wins?
+    code: 'agrees with you: [[bad:liked more]]
+
+      tells the truth: [[good:useful]]'
+- say: so flip the question, and paste this instead. Three reasons it fails, who would never use it, and the cheapest way to test it.
+  head: Ask why it *fails*
+  tag: THE FIX
+  react: thinking
+  react_at: flip
+  card:
+    type: code
+    file: prompt
+    code: 'Give me [[bad:3 reasons]] this app fails,
+
+      who would [[bad:never use it]],
+
+      and [[good:the cheapest way to test it]].'
+- say: Then take one of those reasons and check it with a real person or real data, not with another chat.
+  head: Check it *outside*
+  tag: THE STEP
+  card:
+    type: flow
+    file: not the chat
+    nodes:
+    - title: One reason
+      sub: pick the worst
+    - title: One person
+      sub: ask them
+    - title: Real data
+      sub: look at it
+    note: The chat is not your user.
+- say: I checked my gym app's rules against my own training spreadsheet. They agreed on thirty-one of thirty-one calls. That's a check,
+    not a compliment.
+  head: '*31 of 31*'
+  tag: MY BUILD
+  card:
+    type: code
+    file: my gym app
+    code: 'app vs my spreadsheet
+
+      same call: [[good:31 of 31]]'
+    stamp: CHECKED
+- say: 'The argue-with-me prompts are free, link in my bio. What did AI last call a great idea? Comment it, or DM me your doubts. Tomorrow:
+    why your app is stuck at half done.'
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - AI LOVES
+  - YOUR IDEA?
+  - '*ASK THIS*'
+  layout: face
+  pose: dissapointed
+  side: right
+  kicker: AI App Doubts · 6/7

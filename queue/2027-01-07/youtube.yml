@@ -1,0 +1,22 @@
+platform: youtube
+format: short
+scheduled_at: '2027-01-07T17:45:00+05:30'
+app: personal
+pillar: lessons
+video:
+  kind: same_as
+  post: instagram-reel
+youtube:
+  title: Is It Safe to Click Yes? 3 Checks Before AI Runs Code
+  description: 'People approve 93% of what their AI coding tool asks. Three questions to ask before you click yes. The before-you-click-yes
+    checklist is free, link in my bio.
+
+
+    #Shorts #vibecoding #buildwithai'
+  tags:
+  - vibe coding
+  - ai coding agent
+  - claude code
+  - ai coding safety
+  - build an app with ai
+  - beginner

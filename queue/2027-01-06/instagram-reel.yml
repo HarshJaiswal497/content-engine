@@ -1,0 +1,106 @@
+platform: instagram
+format: reel
+scheduled_at: '2027-01-06T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Stop arguing with your AI in long chats, because one short note fixes it.
+
+
+  Anthropic''s engineers call it context rot: as a chat gets longer, the model gets worse at recalling what''s in it, and they say it
+  shows up across all models. So keep the facts outside the chat. Ask the AI for a handoff note with what works, what''s broken and
+  what must not change. Save it, open a new chat, paste it first. In my notes app every choice goes into one decisions file, with the
+  reason.
+
+
+  AI App Doubts, part 3 of 7. The spec and rules template is free, link in my bio. How long is your longest AI chat? Comment your guess,
+  or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Stop arguing with your AI in long chats, because one short note fixes it.
+  head: 'Pov: *message 148*'
+  tag: THE DOUBT · 3 OF 7
+  react: shocked
+  react_at: arguing
+  card:
+    type: code
+    file: chat
+    code: 'you: I said [[good:blue button]]
+
+      AI: Great idea! [[bad:Here is red]]
+
+      you: …'
+    stamp: FORGOT
+- say: Anthropic's engineers call it context rot. The more there is in the chat, the worse the model gets at recalling it, and they
+    say it happens across all models,
+  head: It's called *context rot*
+  tag: RESEARCH
+  card:
+    type: code
+    file: recall
+    code: 'short chat → [[good:remembers]]
+
+      long chat → [[bad:starts to slip]]'
+- say: so don't argue with a tired chat. Ask it for a handoff note.
+  head: Get a *handoff note*
+  tag: THE FIX
+  react: cheer
+  react_at: note
+  card:
+    type: code
+    file: prompt
+    code: 'Write a handoff note:
+
+      [[good:what works]], [[bad:what is broken]],
+
+      and [[good:what must not change]].'
+- say: Save that note, open a new chat, and paste it in first. One feature, one chat.
+  head: New chat, *note first*
+  tag: THE STEP
+  card:
+    type: flow
+    file: fresh start
+    nodes:
+    - title: Note
+      sub: save it
+    - title: New chat
+      sub: empty
+    - title: Paste
+      sub: note goes first
+    note: One feature, one chat.
+- say: In my notes app, every choice goes into one decisions file, with the reason. A chat can forget. A file stays.
+  head: A file *stays*
+  tag: MY BUILD
+  react: thinking
+  react_at: file
+  card:
+    type: code
+    file: my notes app
+    code: 'decision: [[good:what we chose]]
+
+      reason: [[good:one line]]
+
+      lives in: [[good:a file, not a chat]]'
+- say: 'The spec and rules template is free, link in my bio. How long is your longest AI chat? Comment your guess, or DM me your doubts.
+    Tomorrow: the button you keep clicking.'
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - YOUR AI
+  - FORGETS
+  - '*FIX: 1 NOTE*'
+  layout: face
+  pose: whyyy-godd
+  side: right
+  kicker: AI App Doubts · 3/7

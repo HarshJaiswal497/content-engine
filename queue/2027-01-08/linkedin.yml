@@ -1,0 +1,31 @@
+platform: linkedin
+format: text
+scheduled_at: '2027-01-08T09:15:00+05:30'
+app: setalytix
+pillar: engineering-deep-dive
+text: 'How does an app guess the calories from a walk? Mine uses three numbers.
+
+
+  Setalytix takes how hard the activity is, your body weight and how long you did it, and multiplies them. The "how hard" part is called
+  a MET value, and it comes from a public reference, the Compendium of Physical Activities.
+
+
+  Walking and running needed more care. They don''t have one difficulty, they have a speed. So for those the app works out the value
+  from how fast you went, and fills in the gaps between the listed speeds.
+
+
+  It''s still an estimate, and the app treats it like one. The number gets a "~" in front, anything you type yourself wins, and you
+  can hide it completely.
+
+
+  I''d rather show a rough number that admits it than an exact one that isn''t.
+
+
+  I''m open to software developer, backend and AI-native engineering roles. If your team cares about details like this, I''d love to
+  talk.
+
+
+  https://app.setalytix.in
+
+
+  #buildinpublic #webdev #fitnesstech'

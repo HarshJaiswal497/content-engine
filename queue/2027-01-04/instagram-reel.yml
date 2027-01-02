@@ -1,0 +1,104 @@
+platform: instagram
+format: reel
+scheduled_at: '2027-01-04T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Never copy AI code without asking this one question. In one study, engineers using AI scored 17 points lower on a quiz about
+  what they''d just built.
+
+
+  That''s an Anthropic study of 52 mostly junior engineers learning a library that was new to them: 50% on the quiz with AI, 67% without.
+  But the people who asked questions and wanted the code explained scored 65% or more. You can start without knowing how to code. Just
+  ask for the why with the code, then say it back in your own words. AI writes a lot of the code in my apps. Deciding what they do,
+  and proving they work, is my job.
+
+
+  AI App Doubts, part 1 of 7. The six-step roadmap is free, link in my bio. Can you explain your last AI change? Comment your honest
+  answer, or DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Never copy AI code without asking this one question. In one study, engineers using AI scored seventeen points lower on a quiz
+    about what they'd just built.
+  head: '*17 points* lower with AI'
+  tag: THE DOUBT · 1 OF 7
+  react: shocked
+  react_at: lower
+  card:
+    type: code
+    file: quiz score
+    code: 'by hand: [[good:67%]]
+
+      with AI: [[bad:50%]]'
+    stamp: OUCH
+- say: That's an Anthropic study of fifty-two mostly junior engineers, learning a library that was new to them. But the ones who asked
+    the AI to explain things scored sixty-five or more,
+  head: Asking *why* saved them
+  tag: RESEARCH
+  card:
+    type: code
+    file: who did well
+    code: 'just took the code: [[bad:low]]
+
+      asked questions: [[good:65%+]]'
+- say: so you can start today without knowing how to code. The one question is why. Ask for it every time, along with the code.
+  head: Code *plus why*
+  tag: THE FIX
+  react: cheer
+  react_at: why
+  card:
+    type: code
+    file: prompt
+    code: 'Build this, then explain it
+
+      [[good:like I have never coded]]:
+
+      what it does, and [[good:why this way]].'
+- say: Then say it back in your own words. If you can't, ask again before you move on.
+  head: Say it *back*
+  tag: THE STEP
+  react: thinking
+  react_at: back
+  card:
+    type: flow
+    file: after every change
+    nodes:
+    - title: Ask
+      sub: what and why
+    - title: Say it
+      sub: your own words
+    - title: Stuck?
+      sub: ask again
+    note: One minute per change.
+- say: AI writes a lot of the code in my apps. Deciding what they should do, and proving they work, is my job.
+  head: My job is *deciding*
+  tag: MY BUILD
+  card:
+    type: code
+    file: my apps
+    code: 'AI: [[good:writes a lot of the code]]
+
+      me: [[good:what it does, does it work]]'
+- say: 'The six-step roadmap is free, link in my bio. Can you explain your last AI change? Comment your honest answer, or DM me your
+    doubts. Tomorrow: someone already built your idea.'
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - DO YOU
+  - STILL NEED
+  - '*TO CODE?*'
+  layout: face
+  pose: thinking
+  side: right
+  kicker: AI App Doubts · 1/7

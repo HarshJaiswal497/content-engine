@@ -1,0 +1,26 @@
+platform: linkedin
+format: text
+scheduled_at: '2027-01-06T09:15:00+05:30'
+app: setalytix
+pillar: build-in-public
+text: 'I changed the look of my entire gym app by editing colours in one place.
+
+
+  Setalytix has 5 main colours: deep indigo, yellow, coral, mint and sky. The slow way to add them is to open every screen and swap
+  every colour.
+
+
+  Instead, the names the screens already used were pointed at new values, in 1 file. Tailwind v4 lets you do that. Every screen changed
+  at once.
+
+
+  It didn''t finish the job. I still had screens tuned by hand after that. But that''s tuning, not repainting.
+
+
+  If you''re building with AI, ask early where the colours live. If the answer is "in every screen", fix that before you design anything.
+
+
+  https://app.setalytix.in
+
+
+  #buildinpublic #webdev #productdesign'

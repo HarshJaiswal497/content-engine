@@ -1,0 +1,104 @@
+platform: instagram
+format: reel
+scheduled_at: '2027-01-10T12:30:00+05:30'
+app: personal
+pillar: lessons
+text: 'Your AI app is stuck at half done because you never gave it one list.
+
+
+  Anthropic''s engineers watched their own AI agents build a web app and saw two failures: trying to build everything at once, and calling
+  it done too early. Their fix was a list of over 200 features, every one marked failing, built one at a time and only ticked after
+  a real test. You need ten lines, not 200. And cut some: I left step counting out of my gym app and parked the music player for later.
+
+
+  AI App Doubts, part 7 of 7. The phase plan template is free, link in my bio. What''s the one feature left on yours? Comment it, or
+  DM me your doubts.
+
+
+  #buildwithai #vibecoding #aicoding #firstapp #learntocode #appdev #buildinpublic #indiedev'
+slides:
+- say: Your AI app is stuck at half done because you never gave it one list.
+  head: Stuck at *half done*
+  tag: THE DOUBT · 7 OF 7
+  react: shocked
+  react_at: stuck
+  card:
+    type: code
+    file: my-app
+    code: 'login: [[good:works]]
+
+      everything else: [[bad:sort of]]'
+    stamp: 50%
+- say: Anthropic's engineers watched their own AI agents build a web app, and saw two failures. Doing everything at once, and calling
+    it done too early,
+  head: '*Two* ways it stalls'
+  tag: RESEARCH
+  card:
+    type: code
+    file: what went wrong
+    code: '1. [[bad:build it all at once]]
+
+      2. [[bad:"looks done to me"]]'
+- say: so they wrote a list of over two hundred features, and marked every single one as failing. Yours needs about ten lines.
+  head: Everything starts *failing*
+  tag: THE FIX
+  react: thinking
+  react_at: failing
+  card:
+    type: code
+    file: features.txt
+    code: '[[bad:✗]] add a note
+
+      [[bad:✗]] edit a note
+
+      [[bad:✗]] still there after refresh'
+- say: Give the AI one line at a time. You test it like a user, and only then does it get a tick.
+  head: One line, *one tick*
+  tag: THE STEP
+  react: cheer
+  react_at: tick
+  card:
+    type: flow
+    file: repeat
+    nodes:
+    - title: One line
+      sub: only that
+    - title: Test it
+      sub: like a user
+    - title: Tick
+      sub: then the next
+    note: No test, no tick.
+- say: And cut some lines. I left step counting out of my gym app, and parked the music player for later. It is live without either
+    one.
+  head: Finished means *cut*
+  tag: MY BUILD
+  card:
+    type: code
+    file: my gym app
+    code: 'log sets: [[good:live]]
+
+      step counting: [[bad:cut]]
+
+      music player: [[bad:later]]'
+- say: The phase plan template is free, link in my bio. What's the one feature left on yours? Comment it, or DM me your doubts. Follow
+    for the next series.
+  head: Free guide in *bio*
+  tag: FREE
+  react: point_down
+  react_at: bio
+  card:
+    type: bio
+    title: FREE GUIDES
+    reply: Link in my bio ↑
+video:
+  kind: teach
+  tone: story
+cover:
+  words:
+  - STUCK AT
+  - HALF DONE?
+  - '*1 LIST*'
+  layout: face
+  pose: surprised
+  side: right
+  kicker: AI App Doubts · 7/7

@@ -1,0 +1,29 @@
+platform: linkedin
+format: image
+scheduled_at: '2027-01-10T09:15:00+05:30'
+app: setalytix
+pillar: product-calls
+text: 'My gym app has an opening animation. If you were just using it, you''ll never see it.
+
+
+  Android closes background apps to free up memory. So you log a set, switch to your music for 90 seconds, come back, and the app starts
+  from zero. With the full logo animation, you''d sit through it between sets.
+
+
+  So Setalytix checks when you last used it. Under 30 minutes? It skips the long intro. Workout still open? You''re straight back in
+  it.
+
+
+  The animation''s still there when you open it after a longer gap.
+
+
+  A nice touch the first time can be a delay the fifth time. Worth checking which one yours is.
+
+
+  https://app.setalytix.in
+
+
+  #buildinpublic #ux #webdev'
+slides:
+- type: big
+  title: Skip the intro if they *just left*
